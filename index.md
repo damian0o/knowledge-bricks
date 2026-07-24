@@ -22,6 +22,15 @@ position on what concepts *are* and where their meaning comes from. This bundle 
 positions explicit: every reasoning operator is grounded in the philosophical tradition that
 thought it through first.
 
+The system's distilled position so far is its three axioms:
+
+* [Concepts have no fixed grounding](/eos/axioms/no-fixed-grounding.md) - no external authority or
+  final definition fixes what a concept means.
+* [Meaning emerges from transformations](/eos/axioms/meaning-from-transformation.md) - what a
+  concept means is what the operators can do with it.
+* [No privileged reference system exists](/eos/axioms/no-privileged-reference.md) - every
+  stabilization is local and revisable.
+
 ## What
 
 Two linked graphs, philosophy first:
