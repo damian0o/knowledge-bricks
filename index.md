@@ -41,9 +41,24 @@ Two linked graphs, philosophy first:
 * [EOS — Epistemic Operator System](/eos/index.md) - the meta-reasoning layer of the AI Code
   Assistant (ACA v5): operators, axioms, types, and system dynamics; how the agent thinks.
 
-The spine between them: the 7 operator-grounding thinkers — Kant, Quine, Wittgenstein, Deleuze,
-Foucault, Derrida, Latour — link forward to the EOS operator they ground, and each operator links
-back.
+The spine between them — each thinker links forward to the operator they ground, and each operator
+links back:
+
+| Thinker | Grounds |
+|---------|---------|
+| [Kant](/philosophy/empiricism-kant/kant.md) | [O1_FOUNDATION](/eos/operators/o1-foundation.md) |
+| [Wittgenstein](/philosophy/nineteenth-twentieth/wittgenstein.md) | [O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md) |
+| [Deleuze](/philosophy/poststructuralist/deleuze.md) | [O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md) and [system dynamics](/eos/dynamics.md) |
+| [Quine](/philosophy/nineteenth-twentieth/quine.md) | [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md) |
+| [Latour](/philosophy/poststructuralist/latour.md) | [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md) |
+| [Foucault](/philosophy/poststructuralist/foucault.md) | [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
+| [Derrida](/philosophy/poststructuralist/derrida.md) | [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
+
+[O2_INTERNALIZATION](/eos/operators/o2-internalization.md) is grounded in the user model (ACA §8),
+not a philosopher — by design. Cross-cultural antecedents:
+[Dependent Origination](/philosophy/cross-cultural/dependent-origination.md) also grounds
+O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) grounds the
+[no-fixed-grounding axiom](/eos/axioms/no-fixed-grounding.md).
 
 ## How
 
