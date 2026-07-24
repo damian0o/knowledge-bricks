@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-07-24
+
+* **Update** — Rewrote the bundle-root `index.md` to lead with the philosophical problem the bundle works on (what reality is, and how an agent reasons without fixed grounding) and restructured it as Why / What / How, listing philosophy before EOS.
+
 ## 2026-06-22
 
 * **Creation** — Added a `philosophy/cross-cultural/` cluster (Proposal A): Nāgārjuna (śūnyatā), Pratītyasamutpāda (dependent origination), Śaṅkara (Advaita Vedānta), Laozi, Zhuangzi — non-Western conceptions of reality.
