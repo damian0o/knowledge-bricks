@@ -101,3 +101,7 @@ How to read this bundle:
   reacts-against / refines / opposes / synthesizes / grounds).
 * The "next step for philosophy to resolve" is deliberately left unwritten — do not fill it
   without an explicit decision.
+* Prefer a picture? The bundle renders as an interactive knowledge graph on the live site:
+  <https://damian0o.github.io/knowledge-bricks/>.
+* Change history lives in [the change log](/log.md); authoring conventions (frontmatter, link
+  rules, verification) live in `AGENTS.md` at the repo root.
