@@ -102,7 +102,9 @@ Keep both directions in sync when editing either side.
 5. Add a bullet for it to the cluster's `index.md` (`* [Title](/path.md) - one-line description`).
 6. If it is a grounding thinker, keep the forward/back links consistent on both sides.
 7. Append a `**Update**`/`**Creation**` entry under today's date in `log.md` (newest-first).
-8. Run the verification commands below.
+8. If you added or removed a concept file, update the stats line at the top of the bundle-root
+   `index.md` (concept count, and cluster/operator/axiom counts if those changed).
+9. Run the verification commands below.
 
 ## Verification
 
