@@ -57,7 +57,7 @@ const groundingU = uniqById(groundingNodes);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    <style>
+    <style is:global>
       :root {
         --bg: #0f1115;
         --panel: #171a21;
@@ -103,6 +103,9 @@ const groundingU = uniqById(groundingNodes);
       h1 { margin: 0.6rem 0 0.3rem; line-height: 1.2; }
       .desc { color: var(--muted); margin-top: 0; }
       article :is(h2, h3) { margin-top: 2rem; }
+      article table { border-collapse: collapse; margin: 1rem 0; display: block; overflow-x: auto; }
+      article th, article td { border: 1px solid var(--border); padding: 0.4rem 0.75rem; text-align: left; }
+      article th { background: var(--panel); }
       article pre { background: #0b0d11; padding: 1rem; border-radius: 8px; overflow-x: auto; border: 1px solid var(--border); }
       article code { background: #0b0d11; padding: 0.1rem 0.3rem; border-radius: 4px; }
       article pre code { background: none; padding: 0; }
@@ -131,7 +134,7 @@ const groundingU = uniqById(groundingNodes);
       <div class="meta-type">
         {type && <span class="chip">{type}</span>}
       </div>
-      <h1>{title}</h1>
+      {isConcept && <h1>{title}</h1>}
       {description && <p class="desc">{description}</p>}
       {tags.length > 0 && (
         <ul class="tags">
