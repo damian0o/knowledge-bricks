@@ -60,6 +60,35 @@ not a philosopher — by design. Cross-cultural antecedents:
 O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) grounds the
 [no-fixed-grounding axiom](/eos/axioms/no-fixed-grounding.md).
 
+## Start here — four ways in
+
+* **The long arc — grounds sought and dissolved.**
+  [Parmenides](/philosophy/ancient/parmenides.md) →
+  [Plato](/philosophy/ancient/plato.md) →
+  [Descartes](/philosophy/medieval-rationalist/descartes.md) →
+  [Kant](/philosophy/empiricism-kant/kant.md) →
+  [Nietzsche](/philosophy/nineteenth-twentieth/nietzsche.md) →
+  [Derrida](/philosophy/poststructuralist/derrida.md) — the stability→destabilization story the
+  whole graph tells.
+* **The operator chain.** Read the operators in their default composition order
+  [O1](/eos/operators/o1-foundation.md) →
+  [O4](/eos/operators/o4-relationalization.md) →
+  [O2](/eos/operators/o2-internalization.md) →
+  [O5](/eos/operators/o5-de-referentialization.md) →
+  [O3](/eos/operators/o3-linguistic-shift.md), then see
+  [Configuration](/eos/types/configuration.md) for why that order.
+* **Reality as physics found it.**
+  [Newton](/philosophy/physics-of-reality/newton.md) →
+  [Einstein](/philosophy/physics-of-reality/einstein.md) →
+  [Bohr](/philosophy/physics-of-reality/bohr.md) →
+  [Bell](/philosophy/physics-of-reality/bell.md) →
+  [the Measurement Problem](/philosophy/physics-of-reality/measurement-problem.md).
+* **The non-Western entry.**
+  [Dependent Origination](/philosophy/cross-cultural/dependent-origination.md) →
+  [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) →
+  [the no-fixed-grounding axiom](/eos/axioms/no-fixed-grounding.md) — reaching the same endpoint
+  from outside the Western line.
+
 ## How
 
 How to read this bundle:
