@@ -105,3 +105,13 @@ How to read this bundle:
   <https://damian0o.github.io/knowledge-bricks/>.
 * Change history lives in [the change log](/log.md); authoring conventions (frontmatter, link
   rules, verification) live in `AGENTS.md` at the repo root.
+
+## The open question
+
+Every era in this graph proposed a ground for reality — Being, the Forms, God, substance, the
+transcendental subject, language, power, différance, the wavefunction — and each ground was
+destabilized by what came after. EOS inherits that endpoint as its three axioms. What no node yet
+states is the next move. That node — the "next step for philosophy to resolve" — is the empty
+socket the whole graph points at, and it is deliberately unwritten. This section names the socket;
+it does not fill it. Filling it requires an explicit decision, recorded in
+[the change log](/log.md).

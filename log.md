@@ -2,6 +2,7 @@
 
 ## 2026-07-24
 
+* **Update** — Added "The open question" closing section to the bundle-root `index.md`, naming the deliberately empty "next step for philosophy to resolve" socket without filling it (no new node created).
 * **Update** — Linked the live interactive graph (GitHub Pages) and pointed to `log.md`/AGENTS.md from the bundle-root `index.md` "How" section.
 * **Update** — Added a "Start here — four ways in" section to the bundle-root `index.md`: the stability→destabilization arc, the default operator chain, the physics track, and the non-Western entry.
 * **Update** — Replaced the spine prose in the bundle-root `index.md` with a full grounding table (7 thinkers + O2 exception + cross-cultural antecedents), previously visible only in AGENTS.md.
