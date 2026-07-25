@@ -15,5 +15,7 @@ Ontological relativity ("to be is to be the value of a bound variable"); confirm
 ## Relations
 Quine **refines** and **reacts against** the logical positivism of Rudolf Carnap, rejecting the analytic/synthetic dogma while keeping a naturalized empiricism. His holism descends from Pierre Duhem, and his pragmatism from [William James](/philosophy/nineteenth-twentieth/james.md). He **influenced** Donald Davidson.
 
+He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for meaning.
+
 ## Grounds
 Quine grounds **[O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md)**: epistemic holism — no belief or concept exists in isolation; each is a node in a web, and changing one propagates through the whole. The operator maps a concept `C → graph(relations(C))`: a bugfix is never just a bugfix, but a node in a graph.

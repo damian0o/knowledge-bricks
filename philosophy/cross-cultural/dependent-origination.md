@@ -18,6 +18,8 @@ Pratītyasamutpāda (dependent co-arising) · conditioned existence · the relat
 
 Provides the ground that [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) radicalizes into emptiness. As a thoroughly relational ontology it resonates with [Quine](/philosophy/nineteenth-twentieth/quine.md)'s holism (no belief or thing in isolation), [Latour](/philosophy/poststructuralist/latour.md)'s actor-networks, and [Whitehead](/philosophy/nineteenth-twentieth/whitehead.md)'s mutually prehending occasions.
 
+It **anchors** the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) outside the Western line.
+
 ## Grounds
 
 A ~2,000-year-old statement of [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md): a concept is what its relations make it — `C → graph(relations(C))` — long before Quine or Latour gave it modern form.

@@ -20,3 +20,5 @@ Newton **opposes** [Leibniz's relational view of space and time](/philosophy/med
 — the Leibniz–Clarke correspondence is the classic confrontation between substantival and
 relational space. His absolute framework is the view that later **influences and provokes**
 [Einstein's relativity](/philosophy/physics-of-reality/einstein.md), which dismantles it.
+
+He **anchors** the Absolute pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md).

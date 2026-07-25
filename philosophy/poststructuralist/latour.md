@@ -23,6 +23,8 @@ the Cartesian and Kantian tradition, which treats the knowing mind as separate f
 world of objects. His relational picture overlaps with the holism running from
 [Quine's web of belief](/philosophy/nineteenth-twentieth/quine.md): no node stands alone.
 
+He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for actors and networks.
+
 ## Grounds
 Latour grounds [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md): in EOS the
 concept space includes non-human actors — the codebase, the CI pipeline, the wiki — as equal

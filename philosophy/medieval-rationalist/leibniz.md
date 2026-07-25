@@ -29,3 +29,5 @@ substantial forms as entelechies. On space and time he **opposes**
 [Newton](/philosophy/physics-of-reality/newton.md) in the Leibniz–Clarke correspondence — relational
 versus absolute space. He **influenced** [Kant](/philosophy/empiricism-kant/kant.md), who would
 critique the rationalist tradition Leibniz crowned.
+
+He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md), against Newton's absolute space.

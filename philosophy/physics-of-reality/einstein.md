@@ -23,3 +23,5 @@ He **synthesizes** [Mach's relational, anti-absolutist empiricism](/philosophy/n
 and [Leibniz's relational space](/philosophy/medieval-rationalist/leibniz.md) into a positive
 physical theory. He **opposes** [Bohr's Copenhagen interpretation](/philosophy/physics-of-reality/bohr.md)
 in the Bohr–Einstein debates, insisting reality has definite properties independent of measurement.
+
+He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for spacetime.

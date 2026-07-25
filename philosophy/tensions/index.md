@@ -6,3 +6,4 @@ the [EOS operators](/eos/index.md) that move concepts along it. Axis bricks are 
 tasks that author them.
 
 * [Being ↔ Becoming](/philosophy/tensions/being-becoming.md) - is the real what never changes, or is change the only reality?
+* [Absolute ↔ Relational](/philosophy/tensions/absolute-relational.md) - does anything exist intrinsically, or is every entity its web of relations?
