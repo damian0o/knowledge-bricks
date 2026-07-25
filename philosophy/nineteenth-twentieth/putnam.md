@@ -14,3 +14,5 @@ Internal realism; the brain-in-a-vat argument; semantic externalism ("meanings a
 
 ## Relations
 Putnam **reacts against** metaphysical realism and, in his internal-realist phase, **opposes** the thoroughgoing naturalism of [W.V.O. Quine](/philosophy/nineteenth-twentieth/quine.md). He was **influenced by** the pragmatism of [William James](/philosophy/nineteenth-twentieth/james.md) and [Charles Sanders Peirce](/philosophy/nineteenth-twentieth/peirce.md), and by the later [Ludwig Wittgenstein](/philosophy/nineteenth-twentieth/wittgenstein.md); his semantic externalism developed alongside Saul Kripke.
+
+He **mediates** the [Realism ↔ Anti-realism tension](/philosophy/tensions/realism-antirealism.md) with internal realism.

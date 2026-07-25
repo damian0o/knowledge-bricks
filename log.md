@@ -2,6 +2,7 @@
 
 ## 2026-07-25
 
+* **Creation** — Added the Realism ↔ Anti-realism tension axis with positions (Aristotle, Einstein, Bohr, Kant, Putnam) and O5/O3/meaning-from-transformation mappings.
 * **Creation** — Added the Absolute ↔ Relational tension axis with positions (Newton, Leibniz, Einstein, Nāgārjuna, Dependent Origination, Quine, Latour) and O4/O5/no-privileged-reference mappings.
 * **Creation** — Added the Being ↔ Becoming tension axis with positions (Parmenides, Heraclitus, Plato, Whitehead, Zhuangzi) and O1/O5/dynamics operator mappings.
 * **Creation** — Opened the `philosophy/tensions/` cluster (Proposal B): defined the `Philosophical Tension` node type, its section conventions, and the tension-edge linking rules in AGENTS.md.

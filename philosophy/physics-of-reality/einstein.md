@@ -25,3 +25,5 @@ physical theory. He **opposes** [Bohr's Copenhagen interpretation](/philosophy/p
 in the Bohr–Einstein debates, insisting reality has definite properties independent of measurement.
 
 He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for spacetime.
+
+He **takes-position** on the Realist pole of the [Realism ↔ Anti-realism tension](/philosophy/tensions/realism-antirealism.md), against Bohr.

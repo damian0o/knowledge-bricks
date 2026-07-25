@@ -23,3 +23,5 @@ Bohr–Einstein debates. He **influences and synthesizes with**
 interpretation. He is the figure that [Schrödinger](/philosophy/physics-of-reality/schrodinger.md),
 [Everett](/philosophy/physics-of-reality/everett.md), [Bohm](/philosophy/physics-of-reality/bohm.md),
 and [Bell](/philosophy/physics-of-reality/bell.md) each **react against**.
+
+He **takes-position** on the Anti-realist pole of the [Realism ↔ Anti-realism tension](/philosophy/tensions/realism-antirealism.md), against Einstein.

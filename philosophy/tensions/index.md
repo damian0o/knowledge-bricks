@@ -7,3 +7,4 @@ tasks that author them.
 
 * [Being ↔ Becoming](/philosophy/tensions/being-becoming.md) - is the real what never changes, or is change the only reality?
 * [Absolute ↔ Relational](/philosophy/tensions/absolute-relational.md) - does anything exist intrinsically, or is every entity its web of relations?
+* [Realism ↔ Anti-realism](/philosophy/tensions/realism-antirealism.md) - is truth correspondence to the world's own structure, or internal to our schemes?

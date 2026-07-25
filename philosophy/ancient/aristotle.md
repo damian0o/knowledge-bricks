@@ -28,3 +28,5 @@ explain form, purpose, and substance. His metaphysics later **influenced**
 that [Avicenna](/philosophy/medieval-rationalist/avicenna.md),
 [Averroes](/philosophy/medieval-rationalist/averroes.md), and
 [Aquinas](/philosophy/medieval-rationalist/aquinas.md) would build upon.
+
+He **anchors** the Realist pole of the [Realism ↔ Anti-realism tension](/philosophy/tensions/realism-antirealism.md).
