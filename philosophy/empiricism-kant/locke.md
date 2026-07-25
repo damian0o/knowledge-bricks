@@ -14,3 +14,5 @@ Tabula rasa (no innate ideas); the distinction between primary and secondary qua
 
 ## Relations
 Locke **reacts against** the innatism of [René Descartes](/philosophy/medieval-rationalist/descartes.md), and was **influenced by** [Francis Bacon](/philosophy/empiricism-kant/bacon.md) and [Thomas Hobbes](/philosophy/empiricism-kant/hobbes.md); his corpuscularian account refines Robert Boyle's chemistry. He **influenced** [George Berkeley](/philosophy/empiricism-kant/berkeley.md), [David Hume](/philosophy/empiricism-kant/hume.md), and [Immanuel Kant](/philosophy/empiricism-kant/kant.md), who took up the empiricist account of experience as the raw material of cognition.
+
+He **takes-position** on the Mind-independent pole of the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md) for primary qualities.

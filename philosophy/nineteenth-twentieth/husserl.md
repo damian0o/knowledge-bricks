@@ -14,3 +14,5 @@ Phenomenology — intentionality and the epoché (transcendental reduction).
 
 ## Relations
 Husserl **refines** the descriptive psychology of his teacher Franz Brentano and **reacts against** psychologism (the reduction of logic to empirical psychology). He was **influenced by** [William James](/philosophy/nineteenth-twentieth/james.md). He **influenced** [Martin Heidegger](/philosophy/nineteenth-twentieth/heidegger.md) and Maurice Merleau-Ponty.
+
+He **mediates** the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md) by bracketing the existence question.

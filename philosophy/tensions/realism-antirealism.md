@@ -46,6 +46,6 @@ physics itself.
 
 ## Relations
 
-This axis is refined by the Mind-dependent ↔ Mind-independent tension: realism is a claim about
+This axis is refined by the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md): realism is a claim about
 truth, mind-independence a claim about existence — they usually travel together but can come
 apart.
