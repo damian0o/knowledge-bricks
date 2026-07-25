@@ -29,6 +29,7 @@ philosophy/                 the foundation graph (conceptions of reality)
   empiricism-kant/          Bacon → Kant
   nineteenth-twentieth/     Hegel → Putnam
   poststructuralist/        Latour, Foucault, Deleuze, Derrida
+  tensions/                 cross-era dialectical axes (Being↔Becoming … Testimony↔Observation)
   physics-of-reality/       Newton → Bell, the Measurement Problem
 docs/superpowers/specs/     design spec(s) — process artifacts, not part of the bundle
 ```
@@ -56,6 +57,7 @@ A concept's **ID is its file path minus `.md`** (e.g. `philosophy/empiricism-kan
 | `EOS Type`                       | `eos/types/`       |
 | `EOS Concept`                    | `eos/dynamics.md`  |
 | `Philosophical Model of Reality` | `philosophy/**`    |
+| `Philosophical Tension`          | `philosophy/tensions/` |
 
 ## Brick body conventions
 
@@ -65,6 +67,9 @@ only for the 7 operator-grounding thinkers — `## Grounds`.
 **EOS Operator** sections: `## Transformation`, `## Engineering mapping`,
 `## Philosophical grounding`, `## Composition rules`, `## Relations`.
 
+**Philosophical Tension** sections: `## The tension`, `## Poles`, `## Positions`,
+`## Operator mapping`, `## Relations`.
+
 Keep bricks concise and complete. They are reference nodes, not essays.
 
 ## Links and the graph
@@ -72,7 +77,8 @@ Keep bricks concise and complete. They are reference nodes, not essays.
 - Links are **plain markdown, bundle-relative, with a leading slash and `.md` suffix**:
   `[reacts against Hume](/philosophy/empiricism-kant/hume.md)`.
 - A link asserts an **untyped directed edge**. The **prose around it names the relationship** —
-  one of: influenced / reacts-against / refines / opposes / synthesizes / grounds.
+  one of: influenced / reacts-against / refines / opposes / synthesizes / grounds; tension edges
+  additionally use: anchors / takes-position / mediates / maps-onto.
 - **Only link to concept IDs that exist.** For thinkers not in the bundle (e.g. Zeno of Elea,
   Feuerbach, Frege, de Broglie), mention them in plain prose with no link.
 
@@ -92,6 +98,13 @@ Keep both directions in sync when editing either side.
 | Derrida      | `O5_DE_REFERENTIALIZATION`                           |
 
 `O2_INTERNALIZATION` is grounded in the **user model (ACA §8)**, not a philosopher — by design.
+
+### Tension edges (the dialectical axes)
+
+Each `Philosophical Tension` brick links to the thinkers who take positions on it; each named
+thinker links back with one sentence at the end of its `## Relations` section. Keep both
+directions in sync. Tension→operator links (`## Operator mapping`) are one-way by design —
+operators do not link back to tensions.
 
 ## Adding or editing a brick — checklist
 

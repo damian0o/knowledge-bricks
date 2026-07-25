@@ -1,0 +1,6 @@
+# Philosophical Tensions — Dialectical Axes
+
+Recurring dialectics that cut across eras: axes on which thinkers take positions rather than
+schools they belong to. Each tension names its poles, the positions taken across the graph, and
+the [EOS operators](/eos/index.md) that move concepts along it. Axis bricks are added by the
+tasks that author them.

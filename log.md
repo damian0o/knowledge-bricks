@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-07-25
+
+* **Creation** — Opened the `philosophy/tensions/` cluster (Proposal B): defined the `Philosophical Tension` node type, its section conventions, and the tension-edge linking rules in AGENTS.md.
+
 ## 2026-07-24
 
 * **Update** — Added "The open question" closing section to the bundle-root `index.md`, naming the deliberately empty "next step for philosophy to resolve" socket without filling it (no new node created).
