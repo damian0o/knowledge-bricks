@@ -4,3 +4,5 @@ Recurring dialectics that cut across eras: axes on which thinkers take positions
 schools they belong to. Each tension names its poles, the positions taken across the graph, and
 the [EOS operators](/eos/index.md) that move concepts along it. Axis bricks are added by the
 tasks that author them.
+
+* [Being ↔ Becoming](/philosophy/tensions/being-becoming.md) - is the real what never changes, or is change the only reality?

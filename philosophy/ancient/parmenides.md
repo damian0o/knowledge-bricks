@@ -28,3 +28,5 @@ monism) and decisively **influenced** [Plato](/philosophy/ancient/plato.md), who
 changelessness of true reality into the Forms, as well as the
 [atomists](/philosophy/ancient/atomists.md), who answered him by splitting Being into many unchanging
 atoms.
+
+He **anchors** the Being pole of the [Being ↔ Becoming tension](/philosophy/tensions/being-becoming.md).

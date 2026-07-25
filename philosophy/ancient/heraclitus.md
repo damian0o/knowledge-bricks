@@ -25,3 +25,5 @@ Heraclitus makes change the essence of reality — the two define the Being/Beco
 and most directly the [Stoics](/philosophy/ancient/stoics.md), who adopted his Logos and his fire as
 the active principle of the cosmos. His pupil Cratylus pushed the flux doctrine to the point of
 silence.
+
+He **anchors** the Becoming pole of the [Being ↔ Becoming tension](/philosophy/tensions/being-becoming.md).

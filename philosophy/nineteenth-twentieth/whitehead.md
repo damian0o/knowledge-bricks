@@ -14,3 +14,5 @@ Process and actual occasions (prehension; the fallacy of misplaced concreteness)
 
 ## Relations
 Whitehead was **influenced by** [Henri Bergson](/philosophy/nineteenth-twentieth/bergson.md) and [William James](/philosophy/nineteenth-twentieth/james.md), and **synthesizes** the logical work of his *Principia Mathematica* collaborator [Bertrand Russell](/philosophy/nineteenth-twentieth/russell.md) into a speculative metaphysics. He **opposes** scientific materialism.
+
+He **takes-position** on the Becoming pole of the [Being ↔ Becoming tension](/philosophy/tensions/being-becoming.md).

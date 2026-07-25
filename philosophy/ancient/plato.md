@@ -27,3 +27,5 @@ own realm. He absorbs the mathematical metaphysics of
 Sophists. He **influenced** his pupil [Aristotle](/philosophy/ancient/aristotle.md) (who would revise
 him) and, centuries later, [Plotinus](/philosophy/ancient/plotinus.md), who systematized Platonism
 into Neoplatonism.
+
+He **mediates** the [Being ↔ Becoming tension](/philosophy/tensions/being-becoming.md), splitting reality into unchanging Forms and a becoming sensible world.

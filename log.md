@@ -2,6 +2,7 @@
 
 ## 2026-07-25
 
+* **Creation** — Added the Being ↔ Becoming tension axis with positions (Parmenides, Heraclitus, Plato, Whitehead, Zhuangzi) and O1/O5/dynamics operator mappings.
 * **Creation** — Opened the `philosophy/tensions/` cluster (Proposal B): defined the `Philosophical Tension` node type, its section conventions, and the tension-edge linking rules in AGENTS.md.
 
 ## 2026-07-24
