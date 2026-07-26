@@ -25,3 +25,5 @@ apparatus but **reacts against** him by collapsing the plural substances into on
 [Leibniz](/philosophy/medieval-rationalist/leibniz.md), who recoiled from the monism, and — much later
 — the [German idealism](/philosophy/nineteenth-twentieth/hegel.md) of Hegel and Schelling, who found
 in him the model of an all-encompassing absolute.
+
+He **takes-position** on the One pole of the [One ↔ Many tension](/philosophy/tensions/one-many.md): one substance, infinitely many modes.

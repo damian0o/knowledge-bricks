@@ -31,3 +31,5 @@ versus absolute space. He **influenced** [Kant](/philosophy/empiricism-kant/kant
 critique the rationalist tradition Leibniz crowned.
 
 He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md), against Newton's absolute space.
+
+He **takes-position** on the Many pole of the [One ↔ Many tension](/philosophy/tensions/one-many.md): an infinity of monads.

@@ -26,3 +26,5 @@ of [Pythagoras](/philosophy/ancient/pythagoras.md). He **reacts against** the
 [Stoics](/philosophy/ancient/stoics.md)' materialism and against the Gnostics. His hierarchy of being
 decisively **influenced** [Augustine](/philosophy/medieval-rationalist/augustine.md) and the whole
 medieval Neoplatonic tradition.
+
+He **anchors** the One pole of the [One ↔ Many tension](/philosophy/tensions/one-many.md).

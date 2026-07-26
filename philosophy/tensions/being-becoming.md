@@ -43,5 +43,5 @@ side — to fix a concept is to treat it, for now, as Being.
 
 ## Relations
 
-This axis is refined by the One ↔ Many tension, which asks how the stable is counted rather than
+This axis is refined by the [One ↔ Many tension](/philosophy/tensions/one-many.md), which asks how the stable is counted rather than
 whether it changes.

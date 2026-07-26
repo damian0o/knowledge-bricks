@@ -26,3 +26,5 @@ void, a kind of "what-is-not") become possible. They **oppose** both
 [Aristotle](/philosophy/ancient/aristotle.md) (no immanent forms or final causes). Their materialism
 **influenced** [Epicurus](/philosophy/ancient/epicurus.md), who adopted and modified the atomic
 physics.
+
+They **anchor** the Many pole of the [One ↔ Many tension](/philosophy/tensions/one-many.md).

@@ -2,6 +2,7 @@
 
 ## 2026-07-25
 
+* **Creation** — Added the One ↔ Many tension axis with positions (Plotinus, Spinoza, Advaita Vedānta, the Atomists, Leibniz, Deleuze) and O1/O4 mappings; resolves the pending links from the Being ↔ Becoming and Absolute ↔ Relational bricks.
 * **Creation** — Added the Mind-dependent ↔ Mind-independent tension axis with positions (Locke, Berkeley, Husserl, the Measurement Problem) and O2/O1 mappings.
 * **Creation** — Added the Realism ↔ Anti-realism tension axis with positions (Aristotle, Einstein, Bohr, Kant, Putnam) and O5/O3/meaning-from-transformation mappings.
 * **Creation** — Added the Absolute ↔ Relational tension axis with positions (Newton, Leibniz, Einstein, Nāgārjuna, Dependent Origination, Quine, Latour) and O4/O5/no-privileged-reference mappings.

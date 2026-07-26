@@ -17,3 +17,5 @@ Advaita (non-dualism) · Brahman · māyā / avidyā · the two levels of truth 
 ## Relations
 
 A non-Western counterpart to the appearance/reality split of [Plato](/philosophy/ancient/plato.md) and to the world-as-perception idealism of [Berkeley](/philosophy/empiricism-kant/berkeley.md); its single changeless ground echoes the One of [Plotinus](/philosophy/ancient/plotinus.md) and the unchanging Being of [Parmenides](/philosophy/ancient/parmenides.md). It opposes the no-ground emptiness of [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md).
+
+It **anchors** the One pole of the [One ↔ Many tension](/philosophy/tensions/one-many.md) outside the Western line.

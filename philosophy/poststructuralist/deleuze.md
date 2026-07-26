@@ -22,6 +22,8 @@ Deleuze is **influenced by** [Nietzsche's will to power and eternal return](/phi
 by [Bergson's duration and creative becoming](/philosophy/nineteenth-twentieth/bergson.md),
 and by [Spinoza's single expressive substance](/philosophy/medieval-rationalist/spinoza.md).
 
+He **takes-position** on the Many pole of the [One ↔ Many tension](/philosophy/tensions/one-many.md), radicalized as difference without identity.
+
 ## Grounds
 Deleuze grounds **two** parts of EOS. He grounds
 [O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md) — meaning is generated within

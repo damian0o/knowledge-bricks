@@ -48,5 +48,5 @@ anything else — or is every entity constituted by its web of relations? The ax
 
 ## Relations
 
-This axis is refined by the One ↔ Many tension — a fully relational reality still owes an answer
+This axis is refined by the [One ↔ Many tension](/philosophy/tensions/one-many.md) — a fully relational reality still owes an answer
 to how many relata there are.

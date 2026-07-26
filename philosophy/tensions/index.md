@@ -9,3 +9,4 @@ tasks that author them.
 * [Absolute ↔ Relational](/philosophy/tensions/absolute-relational.md) - does anything exist intrinsically, or is every entity its web of relations?
 * [Realism ↔ Anti-realism](/philosophy/tensions/realism-antirealism.md) - is truth correspondence to the world's own structure, or internal to our schemes?
 * [Mind-dependent ↔ Mind-independent](/philosophy/tensions/mind-independence.md) - would the world be there, just as it is, with no one to perceive it?
+* [One ↔ Many](/philosophy/tensions/one-many.md) - is plurality grounded in a single reality, or fundamental?
