@@ -22,6 +22,8 @@ Foucault is **influenced by** [Nietzsche's perspectivism and genealogy](/philoso
 — there are no facts behind appearances, only interpretations backed by force — and by
 [Heidegger's questioning of the conditions of disclosure](/philosophy/nineteenth-twentieth/heidegger.md).
 
+He **destabilizes** the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): observation produces the truths it claims to find.
+
 ## Grounds
 Foucault grounds [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md): the
 operator that surfaces the hidden power structures embedded in current architectural choices,

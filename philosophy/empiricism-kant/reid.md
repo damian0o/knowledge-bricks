@@ -14,3 +14,5 @@ Common-sense realism and the rejection of the representationalist "theory of ide
 
 ## Relations
 Reid founds his philosophy explicitly to **react against** [David Hume](/philosophy/empiricism-kant/hume.md), refuting Humean skepticism. He **opposes** the immaterialism of [George Berkeley](/philosophy/empiricism-kant/berkeley.md) and the representative way of ideas in [John Locke](/philosophy/empiricism-kant/locke.md). He influenced the later Scottish school and 20th-century direct realism.
+
+He **takes-position** on the Testimony pole of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md), against Hume.

@@ -2,6 +2,7 @@
 
 ## 2026-07-25
 
+* **Creation** — Added the Testimony ↔ Observation tension axis (new to this graph, surfaced from world-state/kernel-observation engineering practice) with positions (Bacon, Hume, Reid, Peirce, Foucault, Latour, the Measurement Problem) and O1/O3/O5 mappings.
 * **Creation** — Added the One ↔ Many tension axis with positions (Plotinus, Spinoza, Advaita Vedānta, the Atomists, Leibniz, Deleuze) and O1/O4 mappings; resolves the pending links from the Being ↔ Becoming and Absolute ↔ Relational bricks.
 * **Creation** — Added the Mind-dependent ↔ Mind-independent tension axis with positions (Locke, Berkeley, Husserl, the Measurement Problem) and O2/O1 mappings.
 * **Creation** — Added the Realism ↔ Anti-realism tension axis with positions (Aristotle, Einstein, Bohr, Kant, Putnam) and O5/O3/meaning-from-transformation mappings.

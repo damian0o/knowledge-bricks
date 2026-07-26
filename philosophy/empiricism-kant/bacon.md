@@ -14,3 +14,5 @@ The inductive method (*Novum Organum*) and the four **Idols** of the mind — th
 
 ## Relations
 Bacon **reacts against** Aristotelian and Scholastic deduction, rejecting the syllogism as a tool for discovering nature — see [Aristotle](/philosophy/ancient/aristotle.md). He **influenced** [Thomas Hobbes](/philosophy/empiricism-kant/hobbes.md), who served as his secretary, and **influenced** the later empiricism of [John Locke](/philosophy/empiricism-kant/locke.md) and the program of the Royal Society.
+
+He **anchors** the Observation pole of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md).

@@ -25,6 +25,8 @@ world of objects. His relational picture overlaps with the holism running from
 
 He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for actors and networks.
 
+He **takes-position** on the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): facts are constructed by chains of inscription devices.
+
 ## Grounds
 Latour grounds [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md): in EOS the
 concept space includes non-human actors — the codebase, the CI pipeline, the wiki — as equal

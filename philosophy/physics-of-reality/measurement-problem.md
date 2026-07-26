@@ -27,3 +27,5 @@ This node **synthesizes** the rival interpretations that descend from the quantu
 graph — the unresolved tension the foundations build toward.
 
 It reopens the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md) inside physics.
+
+It marks the physical limit of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): observation as participation.
