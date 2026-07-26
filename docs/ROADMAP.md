@@ -21,10 +21,10 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
 - [ ] Graph UX: mobile layout, label-collision handling, maybe a minimap.
 
 ## Content (deepen the philosophy)
-- [ ] **Proposal B — "conceptual tensions" layer.** New node type `Philosophical Tension` for
+- [x] **Proposal B — "conceptual tensions" layer.** New node type `Philosophical Tension` for
   recurring dialectics (Being↔Becoming, Absolute↔Relational, Realism↔Anti-realism,
   Mind-dependent↔Mind-independent, One↔Many). Thinkers link to the axes they take a position on;
-  maps onto operators (O5 destabilizes Absolute→Relational, etc.). Top content pick.
+  maps onto operators (O5 destabilizes Absolute→Relational, etc.). Top content pick. (Shipped 2026-07-25: philosophy/tensions/ with 6 axes, including the new Testimony↔Observation axis from engineering practice.)
 - [ ] **Accuracy pass.** Re-verify the philosophy influence edges against real sources (SEP/IEP)
   with web access — the original authoring agents had none. Standard scholarship, but unverified.
 - [ ] **Proposal C — synthesis "arc" brick.** One node reading the whole graph as the

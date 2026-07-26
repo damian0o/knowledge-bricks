@@ -2,6 +2,7 @@
 
 ## 2026-07-25
 
+* **Update** — Closed out the tensions layer: stats line 75→81 concepts / 7→8 clusters, ROADMAP Proposal B ticked, site build verified with the new node type in the graph.
 * **Creation** — Added the Testimony ↔ Observation tension axis (new to this graph, surfaced from world-state/kernel-observation engineering practice) with positions (Bacon, Hume, Reid, Peirce, Foucault, Latour, the Measurement Problem) and O1/O3/O5 mappings.
 * **Creation** — Added the One ↔ Many tension axis with positions (Plotinus, Spinoza, Advaita Vedānta, the Atomists, Leibniz, Deleuze) and O1/O4 mappings; resolves the pending links from the Being ↔ Becoming and Absolute ↔ Relational bricks.
 * **Creation** — Added the Mind-dependent ↔ Mind-independent tension axis with positions (Locke, Berkeley, Husserl, the Measurement Problem) and O2/O1 mappings.
