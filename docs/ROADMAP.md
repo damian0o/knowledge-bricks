@@ -15,9 +15,10 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
   `main` → `gh-pages` on every push (Astro build, Node 22, checkout/setup-node v5).
 
 ## Polish (quick wins)
-- [ ] **README.md** at repo root — what an OKF bundle is, the EOS↔philosophy idea, the live
+- [x] **README.md** at repo root — what an OKF bundle is, the EOS↔philosophy idea, the live
   link, how to run the builder. (The GitHub landing page is currently bare. Highest priority.)
-- [ ] Repo description + topics on GitHub for discoverability.
+  (Shipped 2026-07-27.)
+- [x] Repo description + topics on GitHub for discoverability. (Set 2026-07-27.)
 - [ ] Graph UX: mobile layout, label-collision handling, maybe a minimap.
 
 ## Content (deepen the philosophy)

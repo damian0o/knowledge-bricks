@@ -14,6 +14,7 @@ tooling, parseable by agents without an SDK, and diffable in version control.
 ## Repository layout
 
 ```
+README.md                   GitHub landing page — orientation + live links (not an OKF concept)
 index.md                    bundle root (the ONLY index with frontmatter: okf_version: "0.1")
 log.md                      change history (newest-first)
 eos/                        the formal system
@@ -31,7 +32,8 @@ philosophy/                 the foundation graph (conceptions of reality)
   poststructuralist/        Latour, Foucault, Deleuze, Derrida
   tensions/                 cross-era dialectical axes (Being↔Becoming … Testimony↔Observation)
   physics-of-reality/       Newton → Bell, the Measurement Problem
-docs/superpowers/specs/     design spec(s) — process artifacts, not part of the bundle
+  cross-cultural/           Dependent Origination, Nāgārjuna, Śaṅkara, Laozi, Zhuangzi
+docs/superpowers/           design specs & implementation plans — process artifacts, not the bundle
 ```
 
 A concept's **ID is its file path minus `.md`** (e.g. `philosophy/empiricism-kant/kant`).
@@ -141,7 +143,8 @@ grep -rhoE '\]\(/[A-Za-z0-9_./-]+\.md\)' eos philosophy index.md \
 - **Never include AI-tool annotations** in commit messages (no `Co-authored-by: Claude/Copilot`,
   no "Generated with AI"). `git blame` must reflect human decision ownership. This follows the
   project's own ACA §4.7.2 rule and applies to all commits here.
-- Default branch is `main`. No remote is configured.
+- Default branch is `main`. Remote: `origin → github.com:damian0o/knowledge-bricks` (use the
+  `damian0o` account). CI builds and deploys `main` → GitHub Pages on every push.
 
 ## Scope notes / conventions of intent
 

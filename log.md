@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-07-27
+
+* **Creation** — Added a repo-root `README.md` (GitHub landing page): what an OKF bundle is, the EOS↔philosophy idea, live-site links, and how to run the builder; set the GitHub repo description and topics.
+* **Update** — Refreshed stale facts in AGENTS.md: added the missing `cross-cultural/` cluster and `README.md` to the layout tree, and replaced the "no remote is configured" line with the actual origin + Pages CI deploy.
+
 ## 2026-07-25
 
 * **Update** — Closed out the tensions layer: stats line 75→81 concepts / 7→8 clusters, ROADMAP Proposal B ticked, site build verified with the new node type in the graph.
