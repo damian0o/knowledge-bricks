@@ -1781,12 +1781,12 @@
     },
     {
       "source": "philosophy/nineteenth-twentieth/james",
-      "target": "philosophy/nineteenth-twentieth/husserl",
+      "target": "philosophy/nineteenth-twentieth/bergson",
       "kind": "influence"
     },
     {
       "source": "philosophy/nineteenth-twentieth/james",
-      "target": "philosophy/nineteenth-twentieth/bergson",
+      "target": "philosophy/nineteenth-twentieth/husserl",
       "kind": "influence"
     },
     {
@@ -1845,11 +1845,6 @@
       "kind": "influence"
     },
     {
-      "source": "philosophy/nineteenth-twentieth/nietzsche",
-      "target": "philosophy/nineteenth-twentieth/bergson",
-      "kind": "influence"
-    },
-    {
       "source": "philosophy/nineteenth-twentieth/peirce",
       "target": "philosophy/empiricism-kant/kant",
       "kind": "influence"
@@ -1892,11 +1887,6 @@
     {
       "source": "philosophy/nineteenth-twentieth/putnam",
       "target": "philosophy/tensions/realism-antirealism",
-      "kind": "influence"
-    },
-    {
-      "source": "philosophy/nineteenth-twentieth/quine",
-      "target": "philosophy/nineteenth-twentieth/james",
       "kind": "influence"
     },
     {
