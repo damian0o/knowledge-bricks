@@ -13,4 +13,4 @@ Real time is not the spatialized, measurable time of physics but **durée** — 
 Duration (durée) and élan vital — reality as creative becoming.
 
 ## Relations
-Bergson was **influenced by** [William James](/philosophy/nineteenth-twentieth/james.md) (mutual influence) and reacts against Herbert Spencer's mechanistic evolution. He **opposes** [Albert Einstein](/philosophy/physics-of-reality/einstein.md) on the nature of time (their 1922 debate). He **influenced** [Alfred North Whitehead](/philosophy/nineteenth-twentieth/whitehead.md).
+Bergson **influenced** [William James](/philosophy/nineteenth-twentieth/james.md), who championed *Creative Evolution* (the two exchanged warm admiration, but the documented influence runs this way), and reacts against Herbert Spencer's mechanistic evolution. He **opposes** [Albert Einstein](/philosophy/physics-of-reality/einstein.md) on the nature of time (their 1922 debate). He **influenced** [Alfred North Whitehead](/philosophy/nineteenth-twentieth/whitehead.md).

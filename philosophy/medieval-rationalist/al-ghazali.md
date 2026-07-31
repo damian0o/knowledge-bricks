@@ -8,9 +8,11 @@ timestamp: 2026-06-21
 
 ## The model of reality
 
-Nothing in the world has causal power of its own. What looks like natural causation — fire burning
-cotton — is really **God directly creating each event** in a habitual sequence. The connection
-between "cause" and "effect" is not necessary but customary; God could suspend it at any moment.
+Nothing in the world has necessary causal power of its own. What looks like natural causation —
+fire burning cotton — may be **God directly creating each event** in a habitual sequence (the
+occasionalist reading; per recent scholarship al-Ghazali deliberately left open a modified
+secondary-causation alternative). The connection between "cause" and "effect" is not necessary
+but customary; God could suspend it at any moment.
 Reality is therefore radically contingent on the divine will, and the philosophers err in treating
 the cosmos as necessary or eternal.
 

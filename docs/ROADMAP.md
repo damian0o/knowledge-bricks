@@ -26,8 +26,10 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
   recurring dialectics (Being↔Becoming, Absolute↔Relational, Realism↔Anti-realism,
   Mind-dependent↔Mind-independent, One↔Many). Thinkers link to the axes they take a position on;
   maps onto operators (O5 destabilizes Absolute→Relational, etc.). Top content pick. (Shipped 2026-07-25: philosophy/tensions/ with 6 axes, including the new Testimony↔Observation axis from engineering practice.)
-- [ ] **Accuracy pass.** Re-verify the philosophy influence edges against real sources (SEP/IEP)
+- [x] **Accuracy pass.** Re-verify the philosophy influence edges against real sources (SEP/IEP)
   with web access — the original authoring agents had none. Standard scholarship, but unverified.
+  (Completed 2026-07-31: ~430 claims across all 8 clusters checked against SEP/IEP; 3 outright
+  errors and ~25 overclaimed edges/glosses corrected.)
 - [ ] **Proposal C — synthesis "arc" brick.** One node reading the whole graph as the
   stability→destabilization story and naming EOS's axioms as its inheritance — WITHOUT filling
   the deliberately-empty "next step for philosophy" socket.

@@ -153,7 +153,8 @@ grep -rhoE '\]\(/[A-Za-z0-9_./-]+\.md\)' eos philosophy index.md \
 - The full **ACA v5 / EOS specification is the source material** this bundle encodes, but it is NOT
   this repo's operating mode. Editing the wiki does not mean adopting ACA's response format or
   reasoning protocols. (To adopt those for an agent, put them in this `AGENTS.md` deliberately.)
-- Philosophy content is standard SEP/IEP-level scholarship authored without live web access;
-  influence edges may be re-verified against primary sources before being treated as authoritative.
+- Philosophy content is standard SEP/IEP-level scholarship, verified against SEP/IEP in the
+  2026-07-31 accuracy pass (see `log.md`); new influence edges should be checked against those
+  sources before being added.
 ```
 

@@ -19,13 +19,13 @@ matter remains open.
 The measurement problem; the ontic vs. epistemic status of the wavefunction.
 
 ## Relations
-This node **synthesizes** the rival interpretations that descend from the quantum founders:
+This node **synthesizes** the rival interpretations that descend from the quantum founders —
 [Bohr's Copenhagen](/philosophy/physics-of-reality/bohr.md),
 [Everett's many-worlds](/philosophy/physics-of-reality/everett.md),
-[Bohm's pilot-wave](/philosophy/physics-of-reality/bohm.md), and
-[Bell's nonlocality](/philosophy/physics-of-reality/bell.md). It is the current open edge of the
+[Bohm's pilot-wave](/philosophy/physics-of-reality/bohm.md) — all constrained by
+[Bell's theorem](/philosophy/physics-of-reality/bell.md). It is the current open edge of the
 graph — the unresolved tension the foundations build toward.
 
 It reopens the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md) inside physics.
 
-It marks the physical limit of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): observation as participation.
+It marks the physical limit of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): whether observation is participation remains open.

@@ -10,10 +10,10 @@ timestamp: 2026-06-21
 There is no first philosophy standing outside science. Our ontology — what we take to be real — is whatever our best total theory commits us to: "to be is to be the value of a bound variable." Beliefs do not face experience individually but as one interconnected **web**; any statement can be held true if we adjust others, so no belief is in principle immune from revision and none is purely analytic.
 
 ## Key concept
-Ontological relativity ("to be is to be the value of a bound variable"); confirmation holism; the rejection of the analytic/synthetic distinction.
+The criterion of ontological commitment ("to be is to be the value of a bound variable"); ontological relativity; confirmation holism; the rejection of the analytic/synthetic distinction.
 
 ## Relations
-Quine **refines** and **reacts against** the logical positivism of Rudolf Carnap, rejecting the analytic/synthetic dogma while keeping a naturalized empiricism. His holism descends from Pierre Duhem, and his pragmatism from [William James](/philosophy/nineteenth-twentieth/james.md). He **influenced** Donald Davidson.
+Quine **refines** and **reacts against** the logical positivism of Rudolf Carnap, rejecting the analytic/synthetic dogma while keeping a naturalized empiricism. His holism descends from Pierre Duhem, and his pragmatist streak from C.I. Lewis's conceptual pragmatism (via his teacher's Carnapian milieu) rather than the classical pragmatists. He **influenced** Donald Davidson.
 
 He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for meaning.
 

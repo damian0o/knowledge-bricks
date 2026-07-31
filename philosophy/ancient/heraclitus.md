@@ -8,8 +8,8 @@ timestamp: 2026-06-21
 
 ## The model of reality
 
-Everything flows; nothing stays. Reality is process, not stasis — "you cannot step into the same
-river twice." Yet the flux is not chaos: it is governed by the **Logos**, a rational measure and law,
+Everything flows; nothing stays. Reality is process, not stasis — in the famous paraphrase, "you
+cannot step into the same river twice." Yet the flux is not chaos: it is governed by the **Logos**, a rational measure and law,
 and constituted by the strife and **unity of opposites** (day/night, war/peace). Fire is the
 archetypal stuff, ever-living, kindling and going out in measures.
 
@@ -23,7 +23,7 @@ He **opposes** [Parmenides](/philosophy/ancient/parmenides.md): where Parmenides
 Heraclitus makes change the essence of reality — the two define the Being/Becoming axis. He
 **influenced** [Plato](/philosophy/ancient/plato.md) (whose sensible world of becoming echoes him)
 and most directly the [Stoics](/philosophy/ancient/stoics.md), who adopted his Logos and his fire as
-the active principle of the cosmos. His pupil Cratylus pushed the flux doctrine to the point of
+the active principle of the cosmos. The later Heraclitean Cratylus pushed the flux doctrine to the point of
 silence.
 
 He **anchors** the Becoming pole of the [Being ↔ Becoming tension](/philosophy/tensions/being-becoming.md).

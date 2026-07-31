@@ -21,6 +21,7 @@ The **ontological argument**; *fides quaerens intellectum* (faith seeking unders
 ## Relations
 
 He continues the Platonism of [Augustine](/philosophy/medieval-rationalist/augustine.md). His
-ontological argument was contested in his own day by the monk Gaunilo, and centuries later
-**influenced** [Descartes](/philosophy/medieval-rationalist/descartes.md), who revived it, and
+ontological argument was contested in his own day by the monk Gaunilo, and centuries later was
+revived — apparently independently, since Descartes denied knowing Anselm's text — by
+[Descartes](/philosophy/medieval-rationalist/descartes.md), and taken up by
 [Leibniz](/philosophy/medieval-rationalist/leibniz.md), who sought to repair it.

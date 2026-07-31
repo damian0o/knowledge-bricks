@@ -19,9 +19,10 @@ realism" and the EPR "elements of physical reality".
 
 ## Relations
 Einstein **reacts against** [Newton's absolute space and time](/philosophy/physics-of-reality/newton.md).
-He **synthesizes** [Mach's relational, anti-absolutist empiricism](/philosophy/nineteenth-twentieth/mach.md)
-and [Leibniz's relational space](/philosophy/medieval-rationalist/leibniz.md) into a positive
-physical theory. He **opposes** [Bohr's Copenhagen interpretation](/philosophy/physics-of-reality/bohr.md)
+He was **influenced by** [Mach's relational, anti-absolutist empiricism](/philosophy/nineteenth-twentieth/mach.md)
+— an influence he later qualified, and general relativity only partly vindicates Mach's principle —
+and his theory gives physical form to the relational picture
+[Leibniz](/philosophy/medieval-rationalist/leibniz.md) had defended against Newton. He **opposes** [Bohr's Copenhagen interpretation](/philosophy/physics-of-reality/bohr.md)
 in the Bohr–Einstein debates, insisting reality has definite properties independent of measurement.
 
 He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for spacetime.

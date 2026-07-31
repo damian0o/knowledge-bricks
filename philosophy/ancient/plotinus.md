@@ -22,7 +22,8 @@ this procession.
 
 He **refines** [Plato](/philosophy/ancient/plato.md) into a systematic metaphysics and **synthesizes**
 [Aristotle](/philosophy/ancient/aristotle.md) (Nous as self-thinking thought) with the number-mysticism
-of [Pythagoras](/philosophy/ancient/pythagoras.md). He **reacts against** the
+of the [Pythagoras](/philosophy/ancient/pythagoras.md)-descended tradition (reaching him via the
+Neopythagoreans). He **reacts against** the
 [Stoics](/philosophy/ancient/stoics.md)' materialism and against the Gnostics. His hierarchy of being
 decisively **influenced** [Augustine](/philosophy/medieval-rationalist/augustine.md) and the whole
 medieval Neoplatonic tradition.

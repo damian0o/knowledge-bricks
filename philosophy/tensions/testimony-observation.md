@@ -30,8 +30,8 @@ exactly the point where testimony was expelled.
 
 - [Bacon](/philosophy/empiricism-kant/bacon.md) anchors the Observation pole: knowledge from
   disciplined experiment, against the idols of received authority.
-- [Hume](/philosophy/empiricism-kant/hume.md) radicalizes the Observation pole: no testimony can
-  outweigh uniform experience.
+- [Hume](/philosophy/empiricism-kant/hume.md) radicalizes the Observation pole: testimony of a
+  miracle counts only if its falsehood would be more miraculous than the event it reports.
 - [Reid](/philosophy/empiricism-kant/reid.md) opposes Hume from the Testimony pole: testimony is a
   default-trustworthy faculty, on a par with perception itself.
 - [Peirce](/philosophy/nineteenth-twentieth/peirce.md) refines the Observation pole: the real is
@@ -41,7 +41,8 @@ exactly the point where testimony was expelled.
 - [Latour](/philosophy/poststructuralist/latour.md) refines Foucault's point for instruments:
   facts are constructed by chains of inscription devices, not read off the world.
 - [The Measurement Problem](/philosophy/physics-of-reality/measurement-problem.md) marks the
-  axis's physical limit: at the quantum scale, observation is participation.
+  axis's physical limit: whether observation merely witnesses or partly constitutes the outcome
+  is, at the quantum scale, exactly what remains unresolved.
 
 ## Operator mapping
 

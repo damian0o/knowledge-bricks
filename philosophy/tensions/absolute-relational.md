@@ -23,11 +23,12 @@ anything else — or is every entity constituted by its web of relations? The ax
 ## Positions
 
 - [Newton](/philosophy/physics-of-reality/newton.md) anchors the Absolute pole: space and time as
-  God's sensorium, real containers independent of their contents.
+  real, self-standing containers independent of their contents.
 - [Leibniz](/philosophy/medieval-rationalist/leibniz.md) opposes Newton from the Relational pole:
   space is nothing but the order of coexistences.
 - [Einstein](/philosophy/physics-of-reality/einstein.md) takes-position on the Relational pole for
-  spacetime: no privileged frame, geometry shaped by its contents.
+  spacetime: no privileged frame, geometry shaped by its contents (a relationalist ambition
+  general relativity only partly fulfils).
 - [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) radicalizes the Relational pole: nothing
   whatsoever has svabhāva, intrinsic existence.
 - [Dependent Origination](/philosophy/cross-cultural/dependent-origination.md) anchors the

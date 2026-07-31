@@ -21,9 +21,10 @@ mechanical necessity, with no purpose or design.
 
 The atomists **react against** [Parmenides](/philosophy/ancient/parmenides.md) by splitting his single
 unchanging Being into infinitely many unchanging atoms, so that plurality and motion (through the
-void, a kind of "what-is-not") become possible. They **oppose** both
-[Plato](/philosophy/ancient/plato.md) (no immaterial Forms) and
-[Aristotle](/philosophy/ancient/aristotle.md) (no immanent forms or final causes). Their materialism
+void, a kind of "what-is-not") become possible. Their matter-in-void cosmos leaves no room for
+[Plato](/philosophy/ancient/plato.md)'s immaterial Forms or
+[Aristotle](/philosophy/ancient/aristotle.md)'s immanent forms and final causes — an opposition
+Aristotle prosecuted in detail. Their materialism
 **influenced** [Epicurus](/philosophy/ancient/epicurus.md), who adopted and modified the atomic
 physics.
 

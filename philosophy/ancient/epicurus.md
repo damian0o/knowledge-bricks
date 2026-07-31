@@ -11,7 +11,8 @@ timestamp: 2026-06-21
 Like the earlier atomists, Epicurus holds that only **atoms and void** exist and that the world
 forms by natural processes, not providence. His key addition is the **clinamen** — an uncaused,
 unpredictable atomic "swerve" — which breaks strict mechanical determinism and makes room for the
-genuine novelty of compounds and for human freedom. The gods, if any, do not intervene.
+genuine novelty of compounds and for human freedom. The gods exist — blessed and
+imperishable — but do not concern themselves with the world.
 
 ## Key concept
 

@@ -23,5 +23,5 @@ He **synthesizes** [Plato](/philosophy/ancient/plato.md) into Christian theology
 the emanation metaphysics of [Plotinus](/philosophy/ancient/plotinus.md) (reworked so that the source
 is a personal creator God). He **influenced** [Anselm](/philosophy/medieval-rationalist/anselm.md) and
 [Aquinas](/philosophy/medieval-rationalist/aquinas.md), and his "*si fallor, sum*" ("if I am deceived,
-I exist") **influenced** [Descartes](/philosophy/medieval-rationalist/descartes.md), anticipating the
-cogito.
+I exist") anticipated the cogito of [Descartes](/philosophy/medieval-rationalist/descartes.md) —
+who acknowledged the resemblance while denying he drew on it.

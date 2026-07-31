@@ -1,7 +1,7 @@
 ---
 type: Philosophical Model of Reality
 title: Jacques Derrida — Deconstruction and Différance
-description: There is no stable, self-present reference; meaning is endlessly deferred through a play of differences, so every sign points only to other signs.
+description: There is no stable, self-present reference; meaning is endlessly deferred through a play of differences that afflicts not only signs but everything, with no transcendental signified to halt it.
 tags: [contemporary, poststructuralist, deconstruction, semiotics, anti-foundationalism]
 timestamp: 2026-06-21
 ---

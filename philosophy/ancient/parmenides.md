@@ -20,7 +20,7 @@ Opinion** (the world of appearances and Becoming).
 
 ## Relations
 
-He directly **opposes** [Heraclitus](/philosophy/ancient/heraclitus.md), for whom reality is flux —
+He **opposes** [Heraclitus](/philosophy/ancient/heraclitus.md), for whom reality is flux —
 the two together set the founding tension of Western metaphysics: Being versus Becoming. He
 **reacts against** the Milesian physicists (Thales, Anaximander), who derived a changing cosmos from
 a material principle. His doctrine **influenced** his pupil Zeno of Elea (whose paradoxes defend

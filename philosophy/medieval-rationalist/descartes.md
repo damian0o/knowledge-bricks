@@ -22,7 +22,8 @@ distinct ideas** are true.
 
 He **reacts against** Scholastic Aristotelianism, replacing substantial forms with mechanism. His
 cogito was anticipated by [Augustine](/philosophy/medieval-rationalist/augustine.md), and he
-**refines** [Anselm](/philosophy/medieval-rationalist/anselm.md)'s ontological argument. He
+revives the argument-type of [Anselm](/philosophy/medieval-rationalist/anselm.md)'s ontological
+argument in an independent formulation (he claimed not to know Anselm's version). He
 **influenced** [Spinoza](/philosophy/medieval-rationalist/spinoza.md),
 [Malebranche](/philosophy/medieval-rationalist/malebranche.md), and
 [Leibniz](/philosophy/medieval-rationalist/leibniz.md) — and provoked the empiricist reaction of

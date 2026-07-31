@@ -1,7 +1,7 @@
 ---
 type: Philosophical Model of Reality
 title: Niels Bohr — Complementarity (Copenhagen)
-description: There is no observer-independent quantum reality with definite properties; what is real is constituted only within the indivisible whole of a phenomenon including its classical measuring apparatus.
+description: Quantum systems possess no definite properties prior to measurement; what is real is constituted only within the indivisible whole of a phenomenon including its classical measuring apparatus.
 tags: [quantum, copenhagen, complementarity, anti-realism, instrumentalism]
 timestamp: 2026-06-21
 ---

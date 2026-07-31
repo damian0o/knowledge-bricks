@@ -11,6 +11,9 @@ timestamp: 2026-06-21
 Beneath the sensible world lies a mathematical order: number and ratio are the real principles of
 things. Musical harmony, the cosmos ("harmony of the spheres"), and the soul are all expressions of
 numerical proportion. Reality is intelligible because it is, at bottom, mathematical structure.
+(Modern scholarship credits this number-cosmology largely to later Pythagoreans — Philolaus,
+Archytas — with the securely attested doctrine of Pythagoras himself being metempsychosis; this
+brick stands for the tradition his name carries.)
 
 ## Key concept
 

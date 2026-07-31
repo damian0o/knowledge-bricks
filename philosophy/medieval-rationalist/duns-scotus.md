@@ -20,8 +20,9 @@ Univocity of being; **haecceitas** (thisness); the formal distinction (*distinct
 
 ## Relations
 
-He **reacts against** [Aquinas](/philosophy/medieval-rationalist/aquinas.md), replacing the analogy of
-being with univocity, and contends sharply with his contemporary Henry of Ghent. He **refines**
+He replaces the analogy of being — as held by [Aquinas](/philosophy/medieval-rationalist/aquinas.md),
+though his univocity arguments were aimed principally at his contemporary Henry of Ghent — with
+univocity. He **refines**
 [Avicenna](/philosophy/medieval-rationalist/avicenna.md)'s doctrine of common natures. He
 **influenced** [William of Ockham](/philosophy/medieval-rationalist/ockham.md), who would in turn
 reject the common natures and the formal distinction.

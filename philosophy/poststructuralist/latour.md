@@ -20,8 +20,9 @@ Actor-Network Theory (ANT); the symmetry of human and non-human actors; "follow 
 ## Relations
 Latour **reacts against** the representational, subject-centred epistemology inherited from
 the Cartesian and Kantian tradition, which treats the knowing mind as separate from a passive
-world of objects. His relational picture overlaps with the holism running from
-[Quine's web of belief](/philosophy/nineteenth-twentieth/quine.md): no node stands alone.
+world of objects. His relational picture overlaps with the holist picture familiar from
+[Quine's web of belief](/philosophy/nineteenth-twentieth/quine.md) — a structural kinship, not a
+lineage: no node stands alone.
 
 He **takes-position** on the Relational pole of the [Absolute ↔ Relational tension](/philosophy/tensions/absolute-relational.md) for actors and networks.
 

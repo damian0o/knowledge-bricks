@@ -8,9 +8,10 @@ timestamp: 2026-06-21
 
 ## The model of reality
 Schrödinger's wave mechanics describes the quantum state as a continuous wavefunction evolving
-deterministically by his equation. But he rejected the Copenhagen claim that superpositions
-persist into the macroscopic world: his cat, both alive and dead until observed, was meant to
-expose the absurdity and to force the question of how and when a definite outcome arises.
+deterministically by his equation. But he rejected the claim that the wavefunction alone is a
+complete description of reality: his cat, both alive and dead until observed, was a reductio —
+micro-indeterminacy infects the macroscopic world if the formalism is taken as complete — meant
+to expose the absurdity and to force the question of how and when a definite outcome arises.
 
 ## Key concept
 The wavefunction and the Schrödinger equation; "Schrödinger's cat" and the measurement problem.

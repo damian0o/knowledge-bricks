@@ -19,4 +19,5 @@ The pilot wave and quantum potential; the implicate and explicate order; undivid
 ## Relations
 Bohm **reacts against** [Bohr's Copenhagen interpretation](/philosophy/physics-of-reality/bohr.md)
 and **refines** [Einstein's](/philosophy/physics-of-reality/einstein.md) hope for a realist,
-definite-property theory. His work directly **influences** [Bell](/philosophy/physics-of-reality/bell.md).
+definite-property theory — though at the price of the explicit nonlocality Einstein would not pay;
+Einstein dismissed the theory as "too cheap." His work directly **influences** [Bell](/philosophy/physics-of-reality/bell.md).
