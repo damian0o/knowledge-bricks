@@ -60,6 +60,7 @@ A concept's **ID is its file path minus `.md`** (e.g. `philosophy/empiricism-kan
 | `EOS Concept`                    | `eos/dynamics.md`  |
 | `Philosophical Model of Reality` | `philosophy/**`    |
 | `Philosophical Tension`          | `philosophy/tensions/` |
+| `Synthesis`                      | `philosophy/arc.md`    |
 
 ## Brick body conventions
 
@@ -71,6 +72,9 @@ only for the 7 operator-grounding thinkers — `## Grounds`.
 
 **Philosophical Tension** sections: `## The tension`, `## Poles`, `## Positions`,
 `## Operator mapping`, `## Relations`.
+
+**Synthesis** sections: `## The reading`, `## The movements`, `## The inheritance`,
+`## The empty socket`, `## Relations`.
 
 Keep bricks concise and complete. They are reference nodes, not essays.
 
@@ -107,6 +111,11 @@ Each `Philosophical Tension` brick links to the thinkers who take positions on i
 thinker links back with one sentence at the end of its `## Relations` section. Keep both
 directions in sync. Tension→operator links (`## Operator mapping`) are one-way by design —
 operators do not link back to tensions.
+
+### Arc edges (the synthesis node)
+
+The `Synthesis` node (`philosophy/arc.md`) reads the whole graph and links outward to ~20
+curated anchors. Arc edges are **one-way by design** — mentioned bricks do not link back.
 
 ## Adding or editing a brick — checklist
 

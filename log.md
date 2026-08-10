@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-08-04
+
+* **Update** — Defined the `Synthesis` node type (Proposal C) in AGENTS.md: type-table row, section conventions, and the one-way arc-edge rule.
+
 ## 2026-07-31
 
 * **Update** — Accuracy pass (ROADMAP item): verified ~430 claims across all 8 philosophy clusters against SEP/IEP with live web access. Fixed 3 errors (Cratylus was a later Heraclitean, not Heraclitus's pupil; Epicurus affirmed the gods exist; Everett's target was the von Neumann–Dirac collapse postulate, not "Bohr's collapse") and ~25 overclaimed edges/glosses — notably: Anselm/Augustine→Descartes softened to anticipation; the Bacon→Hobbes→Locke "lineage" cut back to what SEP attests; Quine's pragmatism re-attributed from James to C.I. Lewis; the Bergson↔James arrow flipped to its documented direction; Hegel→Nietzsche made reactive; Scotus's univocity retargeted at Henry of Ghent; al-Ghazali's occasionalism marked deliberately undecided; Pythagoras's number-cosmology credited to later Pythagoreans; Bell's theorem no longer flatly concludes nonlocality; Schrödinger's cat retargeted at wavefunction-completeness; Einstein's Mach/Leibniz edge and Relational-pole placement hedged; Hume's testimony maxim restored to conditional form; Derrida's description un-linguistified; Newton's "God's sensorium" dropped for the attested formulation.
