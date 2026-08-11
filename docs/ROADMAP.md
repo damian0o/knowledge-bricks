@@ -30,9 +30,10 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
   with web access — the original authoring agents had none. Standard scholarship, but unverified.
   (Completed 2026-07-31: ~430 claims across all 8 clusters checked against SEP/IEP; 3 outright
   errors and ~25 overclaimed edges/glosses corrected.)
-- [ ] **Proposal C — synthesis "arc" brick.** One node reading the whole graph as the
+- [x] **Proposal C — synthesis "arc" brick.** One node reading the whole graph as the
   stability→destabilization story and naming EOS's axioms as its inheritance — WITHOUT filling
-  the deliberately-empty "next step for philosophy" socket.
+  the deliberately-empty "next step for philosophy" socket. (Shipped 2026-08-04: philosophy/arc.md,
+  type Synthesis, 20 one-way anchors, socket untouched.)
 - [ ] More cross-cultural breadth (e.g. Confucius, Ibn ʿArabī, Ubuntu/relational ontologies).
 - [ ] Decide how/whether to frame the empty "next step for philosophy to resolve" node as an
   explicit open-question node (currently intentionally absent).
