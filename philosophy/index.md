@@ -25,5 +25,8 @@ synthesis. Seven of these thinkers ground the [EOS operators](/eos/index.md).
 ## Tensions
 * [Tensions](/philosophy/tensions/index.md) - cross-era dialectical axes (Being↔Becoming … Testimony↔Observation) on which thinkers take positions; each maps onto EOS operators
 
+## Synthesis
+* [The Arc](/philosophy/arc.md) - the graph read as one story: grounds proposed → relocated → dissolved, with the EOS axioms as the inheritance
+
 ## Cross-Cultural & Non-Western
 * [Cross-cultural](/philosophy/cross-cultural/index.md) - Dependent Origination *(grounds O4)*, Nāgārjuna *(grounds the no-fixed-grounding axiom)*, Śaṅkara (Advaita Vedānta), Laozi, Zhuangzi

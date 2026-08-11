@@ -4,7 +4,7 @@ okf_version: "0.1"
 
 # knowledge-bricks — the EOS Knowledge Base
 
-*81 concepts · 7 grounding thinkers · 6 operators · 3 axioms · 8 philosophy clusters*
+*82 concepts · 7 grounding thinkers · 6 operators · 3 axioms · 8 philosophy clusters*
 
 **The problem this bundle works on is philosophical: what is reality, and how can a reasoning
 agent operate on concepts when no fixed grounding for them exists?** Twenty-five centuries of
@@ -69,7 +69,7 @@ O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md)
   [Kant](/philosophy/empiricism-kant/kant.md) →
   [Nietzsche](/philosophy/nineteenth-twentieth/nietzsche.md) →
   [Derrida](/philosophy/poststructuralist/derrida.md) — the stability→destabilization story the
-  whole graph tells.
+  whole graph tells, written out in full as [The Arc](/philosophy/arc.md).
 * **The operator chain.** Read the operators in their default composition order
   [O1](/eos/operators/o1-foundation.md) →
   [O4](/eos/operators/o4-relationalization.md) →
