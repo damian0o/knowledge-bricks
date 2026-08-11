@@ -162,6 +162,13 @@
       "url": "/philosophy/ancient/stoics/"
     },
     {
+      "id": "philosophy/arc",
+      "label": "The Arc — Grounds Sought, Relocated, Dissolved",
+      "type": "Synthesis",
+      "cluster": "arc",
+      "url": "/philosophy/arc/"
+    },
+    {
       "id": "philosophy/cross-cultural/advaita-vedanta",
       "label": "Śaṅkara — Advaita Vedānta (Non-Dualism)",
       "type": "Philosophical Model of Reality",
@@ -1088,6 +1095,101 @@
       "source": "philosophy/ancient/stoics",
       "target": "philosophy/ancient/plotinus",
       "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/ancient/parmenides",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/ancient/plato",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/medieval-rationalist/augustine",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/medieval-rationalist/spinoza",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/empiricism-kant/kant",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/nineteenth-twentieth/wittgenstein",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/nineteenth-twentieth/quine",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/poststructuralist/latour",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/nineteenth-twentieth/nietzsche",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/poststructuralist/foucault",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/poststructuralist/derrida",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/physics-of-reality/newton",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/physics-of-reality/measurement-problem",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/cross-cultural/dependent-origination",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "philosophy/cross-cultural/nagarjuna",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "eos/axioms/no-fixed-grounding",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "eos/axioms/meaning-from-transformation",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "eos/axioms/no-privileged-reference",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/arc",
+      "target": "eos/dynamics",
+      "kind": "grounding"
     },
     {
       "source": "philosophy/cross-cultural/advaita-vedanta",
