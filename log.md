@@ -2,6 +2,7 @@
 
 ## 2026-08-04
 
+* **Update** — Final-review fixes: added `arc.md` to the AGENTS.md layout tree, softened "experimental question" in the arc brick, and filed the duplicate-H1 site wart on the ROADMAP.
 * **Update** — Closed out Proposal C: ROADMAP ticked, assembly review passed, site build verified with the Synthesis node in the graph.
 * **Creation** — Added the Synthesis arc brick (`philosophy/arc.md`): the graph read as grounds proposed → relocated → dissolved, with the three EOS axioms as inheritance; 20 one-way anchor links; ends at, and does not fill, the empty next-step socket. Stats 81→82 concepts.
 * **Update** — Defined the `Synthesis` node type (Proposal C) in AGENTS.md: type-table row, section conventions, and the one-way arc-edge rule.

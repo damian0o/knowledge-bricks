@@ -20,6 +20,7 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
   (Shipped 2026-07-27.)
 - [x] Repo description + topics on GitHub for discoverability. (Set 2026-07-27.)
 - [ ] Graph UX: mobile layout, label-collision handling, maybe a minimap.
+- [ ] Concept pages render their H1 twice (frontmatter title + body H1) for tension/arc bricks — fix once, bundle-wide (drop body H1s or strip in the builder).
 
 ## Content (deepen the philosophy)
 - [x] **Proposal B — "conceptual tensions" layer.** New node type `Philosophical Tension` for

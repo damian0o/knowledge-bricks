@@ -44,7 +44,7 @@ defer every final settling of sense. Physics runs the same arc empirically:
 [Newton](/philosophy/physics-of-reality/newton.md)'s absolute stage is dismantled by
 relativity, and the
 [measurement problem](/philosophy/physics-of-reality/measurement-problem.md) leaves
-reality's observer-independence an open experimental question. And the endpoint had been
+reality's observer-independence an open question. And the endpoint had been
 reached before, from outside the Western line:
 [dependent origination](/philosophy/cross-cultural/dependent-origination.md) and
 [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md)'s emptiness deny intrinsic existence
