@@ -33,6 +33,8 @@ pluralisms differ over what the many are — the axis persists through every ans
   infinity of simple monads, each mirroring all the rest.
 - [Deleuze](/philosophy/poststructuralist/deleuze.md) radicalizes the Many pole: difference and
   multiplicity as primary, with identity as an effect.
+- [Ibn ʿArabī](/philosophy/cross-cultural/ibn-arabi.md) takes-position on the One pole from
+  the Sufi line: all things are self-disclosures of one Being (wujūd).
 
 ## Operator mapping
 

@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-08-13
+
+* **Creation** — Added Ibn ʿArabī (waḥdat al-wujūd) to the cross-cultural cluster with a One-pole position on the One ↔ Many axis; opens the Sufi subsection.
+
 ## 2026-08-04
 
 * **Update** — Final-review fixes: added `arc.md` to the AGENTS.md layout tree, softened "experimental question" in the arc brick, and filed the duplicate-H1 site wart on the ROADMAP.

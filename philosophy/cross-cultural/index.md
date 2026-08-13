@@ -12,3 +12,6 @@ Non-Western traditions that converge on — and often anticipate by millennia �
 ## Daoist
 * [Laozi — The Dao as Nameless Ground](/philosophy/cross-cultural/laozi.md) - reality flows from an ineffable, nameless source
 * [Zhuangzi — Dao as Transformation](/philosophy/cross-cultural/zhuangzi.md) - reality as ceaseless transformation; perspectives equalize
+
+## Sufi
+* [Ibn ʿArabī — Waḥdat al-Wujūd](/philosophy/cross-cultural/ibn-arabi.md) - all existence is one Being self-disclosing in infinite forms
