@@ -15,3 +15,6 @@ Non-Western traditions that converge on — and often anticipate by millennia �
 
 ## Sufi
 * [Ibn ʿArabī — Waḥdat al-Wujūd](/philosophy/cross-cultural/ibn-arabi.md) - all existence is one Being self-disclosing in infinite forms
+
+## African
+* [Ubuntu — Relational Personhood](/philosophy/cross-cultural/ubuntu.md) - a person is a person through other persons; being as participation

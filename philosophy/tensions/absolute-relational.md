@@ -37,6 +37,8 @@ anything else — or is every entity constituted by its web of relations? The ax
   meaning: statements face experience as a web, not one by one.
 - [Latour](/philosophy/poststructuralist/latour.md) takes-position on the Relational pole for
   actors: an entity is exactly its network of alliances.
+- [Ubuntu](/philosophy/cross-cultural/ubuntu.md) anchors the Relational pole for personhood:
+  a person is a person through other persons.
 
 ## Operator mapping
 

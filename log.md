@@ -2,6 +2,7 @@
 
 ## 2026-08-13
 
+* **Creation** — Added Ubuntu (relational personhood) to the cross-cultural cluster, anchoring the Relational pole of the Absolute ↔ Relational axis; opens the African subsection.
 * **Creation** — Added Ibn ʿArabī (waḥdat al-wujūd) to the cross-cultural cluster with a One-pole position on the One ↔ Many axis; opens the Sufi subsection.
 
 ## 2026-08-04
