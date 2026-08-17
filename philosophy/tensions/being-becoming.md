@@ -31,6 +31,8 @@ side — to fix a concept is to treat it, for now, as Being.
   refining it into a systematic process metaphysics.
 - [Zhuangzi](/philosophy/cross-cultural/zhuangzi.md) takes-position on the Becoming pole from
   outside the Western line: reality as ceaseless transformation to be ridden, not resisted.
+- [Dōgen](/philosophy/cross-cultural/dogen.md) takes-position on the Becoming pole from the
+  Zen line: being and time are identical — each moment the whole of reality.
 
 ## Operator mapping
 

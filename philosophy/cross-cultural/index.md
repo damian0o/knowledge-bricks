@@ -5,6 +5,7 @@ Non-Western traditions that converge on — and often anticipate by millennia �
 ## Buddhist
 * [Pratītyasamutpāda — Dependent Origination](/philosophy/cross-cultural/dependent-origination.md) - everything arises only in dependence on conditions; grounds O4_RELATIONALIZATION
 * [Nāgārjuna — Śūnyatā (Emptiness)](/philosophy/cross-cultural/nagarjuna.md) - no thing has intrinsic essence; grounds the no-fixed-grounding axiom
+* [Dōgen — Uji (Being-Time)](/philosophy/cross-cultural/dogen.md) - being and time are identical; each moment is the total exertion of reality
 
 ## Vedānta
 * [Śaṅkara — Advaita Vedānta](/philosophy/cross-cultural/advaita-vedanta.md) - only non-dual Brahman is real; the world is māyā
