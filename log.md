@@ -2,6 +2,7 @@
 
 ## 2026-08-13
 
+* **Creation** — Added Confucius (implicit tian/zhengming conception, reference node — no tension position) and Zhu Xi (li/qi synthesis, mediating One ↔ Many) to a new Confucian subsection.
 * **Creation** — Added Dōgen (uji, being-time) to the cross-cultural cluster's Buddhist line, taking the Becoming pole of the Being ↔ Becoming axis.
 * **Creation** — Added Ubuntu (relational personhood) to the cross-cultural cluster, anchoring the Relational pole of the Absolute ↔ Relational axis; opens the African subsection.
 * **Creation** — Added Ibn ʿArabī (waḥdat al-wujūd) to the cross-cultural cluster with a One-pole position on the One ↔ Many axis; opens the Sufi subsection.

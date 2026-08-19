@@ -17,5 +17,9 @@ Non-Western traditions that converge on — and often anticipate by millennia �
 ## Sufi
 * [Ibn ʿArabī — Waḥdat al-Wujūd](/philosophy/cross-cultural/ibn-arabi.md) - all existence is one Being self-disclosing in infinite forms
 
+## Confucian
+* [Confucius — Tian and the Rectification of Names](/philosophy/cross-cultural/confucius.md) - the implicit moral-cosmic order behind the ethics
+* [Zhu Xi — Li and Qi](/philosophy/cross-cultural/zhu-xi.md) - pattern-principle inhering in vital stuff; one li, many manifestations
+
 ## African
 * [Ubuntu — Relational Personhood](/philosophy/cross-cultural/ubuntu.md) - a person is a person through other persons; being as participation

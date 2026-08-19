@@ -35,6 +35,8 @@ pluralisms differ over what the many are — the axis persists through every ans
   multiplicity as primary, with identity as an effect.
 - [Ibn ʿArabī](/philosophy/cross-cultural/ibn-arabi.md) takes-position on the One pole from
   the Sufi line: all things are self-disclosures of one Being (wujūd).
+- [Zhu Xi](/philosophy/cross-cultural/zhu-xi.md) mediates the poles from the Confucian
+  line: principle is one, its manifestations many.
 
 ## Operator mapping
 
