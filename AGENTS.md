@@ -32,7 +32,7 @@ philosophy/                 the foundation graph (conceptions of reality)
   poststructuralist/        Latour, Foucault, Deleuze, Derrida
   tensions/                 cross-era dialectical axes (Being↔Becoming … Testimony↔Observation)
   physics-of-reality/       Newton → Bell, the Measurement Problem
-  cross-cultural/           Dependent Origination, Nāgārjuna, Śaṅkara, Laozi, Zhuangzi
+  cross-cultural/           Dependent Origination → Ubuntu (10 non-Western bricks)
   arc.md                    the Synthesis node — the graph read as one story
 docs/superpowers/           design specs & implementation plans — process artifacts, not the bundle
 ```

@@ -2,6 +2,7 @@
 
 ## 2026-08-13
 
+* **Update** — Closed out cross-cultural breadth: stats 82→87 concepts, name-lists refreshed in philosophy/index.md and AGENTS.md, ROADMAP ticked, site build verified with the five new nodes.
 * **Creation** — Added Confucius (implicit tian/zhengming conception, reference node — no tension position) and Zhu Xi (li/qi synthesis, mediating One ↔ Many) to a new Confucian subsection.
 * **Creation** — Added Dōgen (uji, being-time) to the cross-cultural cluster's Buddhist line, taking the Becoming pole of the Being ↔ Becoming axis.
 * **Creation** — Added Ubuntu (relational personhood) to the cross-cultural cluster, anchoring the Relational pole of the Absolute ↔ Relational axis; opens the African subsection.

@@ -35,7 +35,7 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
   stability→destabilization story and naming EOS's axioms as its inheritance — WITHOUT filling
   the deliberately-empty "next step for philosophy" socket. (Shipped 2026-08-04: philosophy/arc.md,
   type Synthesis, 20 one-way anchors, socket untouched.)
-- [ ] More cross-cultural breadth (e.g. Confucius, Ibn ʿArabī, Ubuntu/relational ontologies).
+- [x] More cross-cultural breadth (e.g. Confucius, Ibn ʿArabī, Ubuntu/relational ontologies). (Shipped 2026-08-13: Ibn ʿArabī, Ubuntu, Dōgen, Zhu Xi, Confucius — cluster now 10 bricks, four new tension positions.)
 - [ ] Decide how/whether to frame the empty "next step for philosophy to resolve" node as an
   explicit open-question node (currently intentionally absent).
 
