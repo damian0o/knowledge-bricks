@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-08-20
+
+* **Update** — Added the comparative relationship verbs (parallels / resonates / anticipates / contrasts) to the AGENTS.md linking vocabulary; the accuracy pass and the cross-cultural bricks already used them to avoid overclaiming influence, and the rulebook now matches the corpus.
+
 ## 2026-08-13
 
 * **Update** — Closed out cross-cultural breadth: stats 82→87 concepts, name-lists refreshed in philosophy/index.md and AGENTS.md, ROADMAP ticked, site build verified with the five new nodes.

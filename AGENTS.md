@@ -84,8 +84,9 @@ Keep bricks concise and complete. They are reference nodes, not essays.
 - Links are **plain markdown, bundle-relative, with a leading slash and `.md` suffix**:
   `[reacts against Hume](/philosophy/empiricism-kant/hume.md)`.
 - A link asserts an **untyped directed edge**. The **prose around it names the relationship** —
-  one of: influenced / reacts-against / refines / opposes / synthesizes / grounds; tension edges
-  additionally use: anchors / takes-position / mediates / maps-onto.
+  one of: influenced / reacts-against / refines / opposes / synthesizes / grounds; comparative
+  edges (kinship without lineage) use: parallels / resonates / anticipates / contrasts; tension
+  edges additionally use: anchors / takes-position / mediates / maps-onto.
 - **Only link to concept IDs that exist.** For thinkers not in the bundle (e.g. Zeno of Elea,
   Feuerbach, Frege, de Broglie), mention them in plain prose with no link.
 
