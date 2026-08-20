@@ -176,11 +176,32 @@
       "url": "/philosophy/cross-cultural/advaita-vedanta/"
     },
     {
+      "id": "philosophy/cross-cultural/confucius",
+      "label": "Confucius — Tian and the Rectification of Names",
+      "type": "Philosophical Model of Reality",
+      "cluster": "cross-cultural",
+      "url": "/philosophy/cross-cultural/confucius/"
+    },
+    {
       "id": "philosophy/cross-cultural/dependent-origination",
       "label": "Pratītyasamutpāda — Dependent Origination",
       "type": "Philosophical Model of Reality",
       "cluster": "cross-cultural",
       "url": "/philosophy/cross-cultural/dependent-origination/"
+    },
+    {
+      "id": "philosophy/cross-cultural/dogen",
+      "label": "Dōgen — Uji (Being-Time)",
+      "type": "Philosophical Model of Reality",
+      "cluster": "cross-cultural",
+      "url": "/philosophy/cross-cultural/dogen/"
+    },
+    {
+      "id": "philosophy/cross-cultural/ibn-arabi",
+      "label": "Ibn ʿArabī — Waḥdat al-Wujūd (Unity of Being)",
+      "type": "Philosophical Model of Reality",
+      "cluster": "cross-cultural",
+      "url": "/philosophy/cross-cultural/ibn-arabi/"
     },
     {
       "id": "philosophy/cross-cultural/laozi",
@@ -195,6 +216,20 @@
       "type": "Philosophical Model of Reality",
       "cluster": "cross-cultural",
       "url": "/philosophy/cross-cultural/nagarjuna/"
+    },
+    {
+      "id": "philosophy/cross-cultural/ubuntu",
+      "label": "Ubuntu — Relational Personhood",
+      "type": "Philosophical Model of Reality",
+      "cluster": "cross-cultural",
+      "url": "/philosophy/cross-cultural/ubuntu/"
+    },
+    {
+      "id": "philosophy/cross-cultural/zhu-xi",
+      "label": "Zhu Xi — Li and Qi (Neo-Confucian Synthesis)",
+      "type": "Philosophical Model of Reality",
+      "cluster": "cross-cultural",
+      "url": "/philosophy/cross-cultural/zhu-xi/"
     },
     {
       "id": "philosophy/cross-cultural/zhuangzi",
@@ -1222,6 +1257,16 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/cross-cultural/confucius",
+      "target": "philosophy/cross-cultural/zhu-xi",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/confucius",
+      "target": "philosophy/cross-cultural/laozi",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/cross-cultural/dependent-origination",
       "target": "philosophy/cross-cultural/nagarjuna",
       "kind": "influence"
@@ -1250,6 +1295,61 @@
       "source": "philosophy/cross-cultural/dependent-origination",
       "target": "eos/operators/o4-relationalization",
       "kind": "grounding"
+    },
+    {
+      "source": "philosophy/cross-cultural/dogen",
+      "target": "philosophy/cross-cultural/nagarjuna",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/dogen",
+      "target": "philosophy/cross-cultural/zhuangzi",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/dogen",
+      "target": "philosophy/ancient/heraclitus",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/dogen",
+      "target": "philosophy/nineteenth-twentieth/whitehead",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/dogen",
+      "target": "philosophy/tensions/being-becoming",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ibn-arabi",
+      "target": "philosophy/medieval-rationalist/al-ghazali",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ibn-arabi",
+      "target": "philosophy/medieval-rationalist/avicenna",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ibn-arabi",
+      "target": "philosophy/ancient/plotinus",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ibn-arabi",
+      "target": "philosophy/medieval-rationalist/spinoza",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ibn-arabi",
+      "target": "philosophy/cross-cultural/advaita-vedanta",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ibn-arabi",
+      "target": "philosophy/tensions/one-many",
+      "kind": "influence"
     },
     {
       "source": "philosophy/cross-cultural/laozi",
@@ -1305,6 +1405,41 @@
       "source": "philosophy/cross-cultural/nagarjuna",
       "target": "eos/axioms/no-fixed-grounding",
       "kind": "grounding"
+    },
+    {
+      "source": "philosophy/cross-cultural/ubuntu",
+      "target": "philosophy/cross-cultural/dependent-origination",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ubuntu",
+      "target": "philosophy/nineteenth-twentieth/quine",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ubuntu",
+      "target": "philosophy/poststructuralist/latour",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/ubuntu",
+      "target": "philosophy/tensions/absolute-relational",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/zhu-xi",
+      "target": "philosophy/cross-cultural/confucius",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/zhu-xi",
+      "target": "philosophy/ancient/aristotle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/cross-cultural/zhu-xi",
+      "target": "philosophy/tensions/one-many",
+      "kind": "influence"
     },
     {
       "source": "philosophy/cross-cultural/zhuangzi",
@@ -2388,6 +2523,11 @@
     },
     {
       "source": "philosophy/tensions/absolute-relational",
+      "target": "philosophy/cross-cultural/ubuntu",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/absolute-relational",
       "target": "eos/operators/o4-relationalization",
       "kind": "grounding"
     },
@@ -2429,6 +2569,11 @@
     {
       "source": "philosophy/tensions/being-becoming",
       "target": "philosophy/cross-cultural/zhuangzi",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/being-becoming",
+      "target": "philosophy/cross-cultural/dogen",
       "kind": "influence"
     },
     {
@@ -2514,6 +2659,16 @@
     {
       "source": "philosophy/tensions/one-many",
       "target": "philosophy/poststructuralist/deleuze",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/one-many",
+      "target": "philosophy/cross-cultural/ibn-arabi",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/one-many",
+      "target": "philosophy/cross-cultural/zhu-xi",
       "kind": "influence"
     },
     {
