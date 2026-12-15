@@ -19,10 +19,11 @@ index.md                    bundle root (the ONLY index with frontmatter: okf_ve
 log.md                      change history (newest-first)
 eos/                        the formal system
   index.md
-  operators/                O1_FOUNDATION … O5_DE_REFERENTIALIZATION, O_META
+  operators/                O1_FOUNDATION … O5_DE_REFERENTIALIZATION, O6_ANCHORING (bundle extension), O_META
   axioms/                   3 foundational axioms
   types/                    Concept, Operator, Configuration
   dynamics.md               open-system / local-stability-global-drift
+  substrate.md              what EOS runs on (an LLM): limits ↔ counterweight operators
 philosophy/                 the foundation graph (conceptions of reality)
   index.md
   ancient/                  Parmenides → Plotinus, Sextus Empiricus
@@ -61,7 +62,7 @@ A concept's **ID is its file path minus `.md`** (e.g. `philosophy/empiricism-kan
 | `EOS Operator`                   | `eos/operators/`   |
 | `EOS Axiom`                      | `eos/axioms/`      |
 | `EOS Type`                       | `eos/types/`       |
-| `EOS Concept`                    | `eos/dynamics.md`  |
+| `EOS Concept`                    | `eos/dynamics.md`, `eos/substrate.md` |
 | `Philosophical Model of Reality` | `philosophy/**`    |
 | `Philosophical Tension`          | `philosophy/tensions/` |
 | `Synthesis`                      | `philosophy/arc.md`    |
@@ -69,7 +70,7 @@ A concept's **ID is its file path minus `.md`** (e.g. `philosophy/empiricism-kan
 ## Brick body conventions
 
 **Philosophy brick** sections: `## The model of reality`, `## Key concept`, `## Relations`, and —
-only for the 7 operator-grounding thinkers — `## Grounds`.
+only for the 9 operator-grounding thinkers — `## Grounds`.
 
 **EOS Operator** sections: `## Transformation`, `## Engineering mapping`,
 `## Philosophical grounding`, `## Composition rules`, `## Relations`.
@@ -107,6 +108,8 @@ Keep both directions in sync when editing either side.
 | Deleuze      | `O3_LINGUISTIC_SHIFT` **and** `eos/dynamics.md`      |
 | Foucault     | `O5_DE_REFERENTIALIZATION`                           |
 | Derrida      | `O5_DE_REFERENTIALIZATION`                           |
+| Harnad       | `O6_ANCHORING` (bundle extension)                    |
+| Peirce       | `O6_ANCHORING` (bundle extension)                    |
 
 `O2_INTERNALIZATION` is grounded in the **user model (ACA §8)**, not a philosopher — by design.
 

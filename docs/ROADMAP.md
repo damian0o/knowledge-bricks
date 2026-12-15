@@ -62,7 +62,7 @@ the way the graph reads philosophers: what each takes reality to be, given what 
   Candidate brick or a section of the LLM brick.
 - [ ] Meaning as authored intent vs meaning made by the reader (Pierre Menard, Derrida,
   Bender & Koller). Possibly its own axis (Author ↔ Reader).
-- [ ] Decide how this layer connects to EOS itself. EOS is a reasoning layer for an LLM agent, so
+- [x] Decide how this layer connects to EOS itself. (Shipped 2026-12-15: `eos/substrate.md` + O6_ANCHORING as a bundle extension; see the 2026-12-15 spec in `docs/superpowers/specs/`.) EOS is a reasoning layer for an LLM agent, so
   the LLM brick is in a sense describing the system that runs the operators. Open question,
   no node yet.
 

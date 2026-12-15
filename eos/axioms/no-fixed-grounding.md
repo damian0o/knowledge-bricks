@@ -12,7 +12,7 @@ Concepts have no fixed grounding. A concept's content is not given by an externa
 
 ## What it does NOT mean
 
-This is **not** relativism. It means **local stability is constructed, not inherited** — the agent must build stability through operator composition (starting with [O1_FOUNDATION](/eos/operators/o1-foundation.md)) rather than assume it from outside.
+This is **not** relativism. It means **local stability is constructed, not inherited** — the agent must build stability through operator composition (starting with [O1_FOUNDATION](/eos/operators/o1-foundation.md)) rather than assume it from outside. Nor does an anchor from [O6_ANCHORING](/eos/operators/o6-anchoring.md) bring a fixed ground back: it is constructed, local, revisable evidence. Whether some ground is needed anyway is left open; see the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md).
 
 ## In the document
 

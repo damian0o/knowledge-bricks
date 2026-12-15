@@ -4,7 +4,7 @@ okf_version: "0.1"
 
 # knowledge-bricks — the EOS Knowledge Base
 
-*100 concepts · 7 grounding thinkers · 6 operators · 3 axioms · 10 philosophy clusters*
+*102 concepts · 9 grounding thinkers · 7 operators · 3 axioms · 10 philosophy clusters*
 
 **The problem this bundle works on is philosophical: what is reality, and how can a reasoning
 agent operate on concepts when no fixed grounding for them exists?** Twenty-five centuries of
@@ -53,6 +53,8 @@ links back:
 | [Latour](/philosophy/poststructuralist/latour.md) | [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md) |
 | [Foucault](/philosophy/poststructuralist/foucault.md) | [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
 | [Derrida](/philosophy/poststructuralist/derrida.md) | [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
+| [Harnad](/philosophy/mind-and-machine/harnad.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md) *(bundle extension)* |
+| [Peirce](/philosophy/nineteenth-twentieth/peirce.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md) *(bundle extension)* |
 
 [O2_INTERNALIZATION](/eos/operators/o2-internalization.md) is grounded in the user model (ACA §8),
 not a philosopher — by design. Cross-cultural antecedents:
@@ -60,7 +62,7 @@ not a philosopher — by design. Cross-cultural antecedents:
 O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) grounds the
 [no-fixed-grounding axiom](/eos/axioms/no-fixed-grounding.md).
 
-## Start here — four ways in
+## Start here — five ways in
 
 * **The long arc — grounds sought and dissolved.**
   [Parmenides](/philosophy/ancient/parmenides.md) →
@@ -72,6 +74,7 @@ O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md)
   whole graph tells, written out in full as [The Arc](/philosophy/arc.md).
 * **The operator chain.** Read the operators in their default composition order
   [O1](/eos/operators/o1-foundation.md) →
+  [O6](/eos/operators/o6-anchoring.md) →
   [O4](/eos/operators/o4-relationalization.md) →
   [O2](/eos/operators/o2-internalization.md) →
   [O5](/eos/operators/o5-de-referentialization.md) →
@@ -88,6 +91,13 @@ O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md)
   [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md) →
   [the no-fixed-grounding axiom](/eos/axioms/no-fixed-grounding.md) — reaching the same endpoint
   from outside the Western line.
+* **If you work with AI agents.**
+  [EOS Substrate](/eos/substrate.md) →
+  [O6_ANCHORING](/eos/operators/o6-anchoring.md) →
+  [Embodied ↔ Symbolic](/philosophy/tensions/embodied-symbolic.md) →
+  [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md) — EOS runs on a language
+  model, and each operator answers one of that model's limits. This path shows why the philosophy
+  is there.
 
 ## How
 

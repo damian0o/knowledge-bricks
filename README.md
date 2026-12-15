@@ -9,7 +9,7 @@ in the philosophical tradition that thought it through first.
 **Live site:** <https://damian0o.github.io/knowledge-bricks/> ·
 **Interactive graph:** <https://damian0o.github.io/knowledge-bricks/graph/>
 
-*81 concepts · 7 grounding thinkers · 6 operators · 3 axioms · 8 philosophy clusters*
+*102 concepts · 9 grounding thinkers · 7 operators · 3 axioms · 10 philosophy clusters*
 
 ## The idea
 
@@ -22,9 +22,11 @@ concepts *are* and where meaning comes from. This bundle makes those positions e
   cross-era dialectical *tensions*), linked as a web of influence, reaction, and synthesis.
 - **[eos/](eos/index.md)** — the operators, axioms, and dynamics of the reasoning layer itself.
 - **The spine** — each operator-grounding thinker (Kant → O1, Quine/Latour → O4, Wittgenstein/
-  Deleuze → O3, Foucault/Derrida → O5) links forward to its operator, and the operator links back.
+  Deleuze → O3, Foucault/Derrida → O5, Harnad/Peirce → O6) links forward to its operator, and the operator links back.
 
-Start reading at **[index.md](index.md)** — it offers four curated paths in. The one node the
+Start reading at **[index.md](index.md)** — it offers five curated paths in. If you work with AI agents, start with
+**[eos/substrate.md](eos/substrate.md)**: EOS runs on a language model, and each operator answers
+one of that model's limits. The one node the
 graph deliberately leaves unwritten is the "next step for philosophy to resolve": the empty socket
 the whole graph points at.
 

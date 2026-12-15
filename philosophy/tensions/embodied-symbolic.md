@@ -76,9 +76,10 @@ can be deeply wrong.
   a model trained on text alone has no reference point outside text. The Embodied pole asks
   whether reasoning can stay sound in that condition. The axiom says no fixed ground exists.
   The axis asks whether some ground is needed anyway.
-- [O1_FOUNDATION](/eos/operators/o1-foundation.md) maps-onto the Embodied pole in Kant's form:
-  perception supplies the content without which concepts are empty, a local foundation that
-  reasoning builds on.
+- [O6_ANCHORING](/eos/operators/o6-anchoring.md) maps-onto the Embodied pole in working form: it
+  adds indices to a reasoning made of symbols, tying claims to execution, measurement or a
+  person's confirmation. Whether that counts as grounding, or only as better calibration, is the
+  question this axis leaves open.
 
 ## Relations
 

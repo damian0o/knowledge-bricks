@@ -19,7 +19,7 @@ O1 ∘ O2 ∘ … ∘ On
 The safe default configuration for code review is:
 
 ```
-O1 ∘ O4 ∘ O2 ∘ O5 ∘ O3
+O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3
 ```
 
-Stabilize → map relations → internalize → challenge assumptions → reframe in domain language. The invariant: never place [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) before [O1_FOUNDATION](/eos/operators/o1-foundation.md). [O_META](/eos/operators/o-meta.md) optimizes a Configuration when its depth exceeds 6 operators.
+Stabilize → anchor the frame in evidence → map relations → internalize → challenge assumptions → reframe in domain language. Two invariants: never place [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) before [O1_FOUNDATION](/eos/operators/o1-foundation.md), and never assert a claim about the state of the world without an anchor from [O6_ANCHORING](/eos/operators/o6-anchoring.md). [O_META](/eos/operators/o-meta.md) optimizes a Configuration when its depth exceeds 6 operators.

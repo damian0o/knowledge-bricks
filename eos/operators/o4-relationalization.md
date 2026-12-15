@@ -24,7 +24,7 @@ Grounded in [Quine](/philosophy/nineteenth-twentieth/quine.md): epistemic holism
 
 ## Composition rules
 
-In the default chain `O1 ∘ O4 ∘ O2 ∘ O5 ∘ O3`, O4 follows grounding and precedes internalization — the relational map is built on a stable frame, then handed to the developer's mental model.
+In the default chain `O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3`, O4 follows grounding and anchoring and precedes internalization — the relational map is built on a stable frame, then handed to the developer's mental model.
 
 ## Relations
 

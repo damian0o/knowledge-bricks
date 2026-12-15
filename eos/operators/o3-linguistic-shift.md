@@ -24,7 +24,7 @@ Grounded in [Wittgenstein](/philosophy/nineteenth-twentieth/wittgenstein.md): me
 
 ## Composition rules
 
-O3 closes the default review chain `O1 ∘ O4 ∘ O2 ∘ O5 ∘ O3` — after assumptions are challenged, the concept is re-expressed in the most apt domain language. Applying O3 last lets the reframing absorb everything the prior operators surfaced.
+O3 closes the default review chain `O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3` — after assumptions are challenged, the concept is re-expressed in the most apt domain language. Applying O3 last lets the reframing absorb everything the prior operators surfaced.
 
 ## Relations
 

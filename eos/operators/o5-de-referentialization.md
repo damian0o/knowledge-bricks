@@ -29,5 +29,6 @@ Grounded in [Foucault](/philosophy/poststructuralist/foucault.md): discourses de
 ## Relations
 
 - Strictly requires [O1_FOUNDATION](/eos/operators/o1-foundation.md) upstream.
+- Is guarded by [O6_ANCHORING](/eos/operators/o6-anchoring.md): what has not been anchored should not be the thing that gets destabilized.
 - Precedes the reframing of [O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md).
 - Policed by [O_META](/eos/operators/o-meta.md).

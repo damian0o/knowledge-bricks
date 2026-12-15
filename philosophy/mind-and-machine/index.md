@@ -9,7 +9,7 @@ of reality: what each one takes the world to be, given what it is trained to pre
 * [Alan Turing — The Imitation Game](/philosophy/mind-and-machine/turing.md) - judge thinking by conversation, not by what is inside
 * [John Searle — The Chinese Room](/philosophy/mind-and-machine/searle.md) - syntax is not enough for semantics
 * [Hubert Dreyfus — What Computers Can't Do](/philosophy/mind-and-machine/dreyfus.md) - intelligence is skilled bodily coping, not rules over representations
-* [Stevan Harnad — The Symbol Grounding Problem](/philosophy/mind-and-machine/harnad.md) - symbols must be grounded in sensorimotor contact, or their meaning is borrowed
+* [Stevan Harnad — The Symbol Grounding Problem](/philosophy/mind-and-machine/harnad.md) - symbols must be grounded in sensorimotor contact, or their meaning is borrowed. Grounds O6_ANCHORING.
 
 ## Architectures as models of reality
 * [Large Language Models — Reality as What Is Said](/philosophy/mind-and-machine/large-language-models.md) - the world learned as the distribution of discourse

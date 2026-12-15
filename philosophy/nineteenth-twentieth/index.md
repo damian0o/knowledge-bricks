@@ -10,7 +10,7 @@ After Kant, reality is reconceived again and again: as Spirit, as Will, as matte
 
 ## Process, pragmatism & phenomenology
 * [Ernst Mach — Empiriocriticism](/philosophy/nineteenth-twentieth/mach.md) - Reality is neutral sensations; absolute space is fiction.
-* [Charles Sanders Peirce — Pragmaticism](/philosophy/nineteenth-twentieth/peirce.md) - The real is the long-run consensus of inquiry.
+* [Charles Sanders Peirce — Pragmaticism](/philosophy/nineteenth-twentieth/peirce.md) - The real is the long-run consensus of inquiry. Grounds O6_ANCHORING.
 * [William James — Radical Empiricism](/philosophy/nineteenth-twentieth/james.md) - Reality is a stream of pure experience; truth is what works.
 * [Henri Bergson — Duration](/philosophy/nineteenth-twentieth/bergson.md) - Reality is continuous creative duration grasped by intuition.
 * [Edmund Husserl — Phenomenology](/philosophy/nineteenth-twentieth/husserl.md) - Describe phenomena as given to consciousness.

@@ -18,3 +18,6 @@ Peirce **refines** [Immanuel Kant](/philosophy/empiricism-kant/kant.md) and **in
 He **takes-position** on the Observation pole of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): the real is what inquiry converges on.
 
 He **refines** the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): a symbol signifies by convention, an index by a real connection to its object.
+
+## Grounds
+Peirce grounds **[O6_ANCHORING](/eos/operators/o6-anchoring.md)**: a symbol signifies by convention, an index by a real connection to its object. A language-model agent reasons in symbols, and O6 adds indices to that reasoning: a test result, a file as it actually reads, a measured value.
