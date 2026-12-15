@@ -92,12 +92,11 @@ O4_RELATIONALIZATION, and [Nāgārjuna](/philosophy/cross-cultural/nagarjuna.md)
   [the no-fixed-grounding axiom](/eos/axioms/no-fixed-grounding.md) — reaching the same endpoint
   from outside the Western line.
 * **If you work with AI agents.**
-  [EOS Substrate](/eos/substrate.md) →
+    [Embodied ↔ Symbolic](/philosophy/tensions/embodied-symbolic.md) →
+  [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md) →
   [O6_ANCHORING](/eos/operators/o6-anchoring.md) →
-  [Embodied ↔ Symbolic](/philosophy/tensions/embodied-symbolic.md) →
-  [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md) — EOS runs on a language
-  model, and each operator answers one of that model's limits. This path shows why the philosophy
-  is there.
+  [EOS Substrate](/eos/substrate.md) — EOS runs on a language model, and most of its operators
+  answer one of that model's limits. The path ends on the substrate's "Why the philosophy".
 
 ## How
 

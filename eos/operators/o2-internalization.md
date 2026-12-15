@@ -24,7 +24,7 @@ O2 is **not grounded in a philosopher**. Its `cognitive_structure` term is suppl
 
 ## Composition rules
 
-Applies after grounding and relational mapping in the default chain `O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3`. It precedes destabilization so the concept is anchored in the developer's model before assumptions are challenged.
+Applies after grounding and relational mapping in the default chain `O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3`. It precedes destabilization so the concept is rooted in the developer's model before assumptions are challenged.
 
 ## Relations
 

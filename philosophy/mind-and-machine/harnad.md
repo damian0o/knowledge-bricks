@@ -33,4 +33,4 @@ the question is not whether a system has a body, but whether its symbols are tie
 other than further symbols.
 
 ## Grounds
-Harnad grounds **[O6_ANCHORING](/eos/operators/o6-anchoring.md)**: an agent whose symbols point only to further symbols must tie its claims to something outside its own text before building on them. The operator takes his problem as working discipline, not as solved: whether anchoring is grounding in his sense stays open.
+Harnad grounds **[O6_ANCHORING](/eos/operators/o6-anchoring.md)**: an agent whose symbols were learned only from further symbols must tie its claims to evidence produced by the things they are about before building on them. The operator takes his problem as working discipline, not as solved: whether anchoring is grounding in his sense stays open.

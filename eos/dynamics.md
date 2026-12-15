@@ -16,6 +16,8 @@ EOS is an **open system**. There is no global equilibrium; state evolves through
 
 Grounded in [Deleuze](/philosophy/poststructuralist/deleuze.md): flows and differentiation without loss of local stability — difference is productive, generating new forms rather than destroying existing ones.
 
+What the dynamics runs on, and the anchoring that keeps local stability checked against reality, is described in [EOS Substrate](/eos/substrate.md).
+
 ## Mappings in the document
 
 - §1.2 YAGNI as contextual — local simplicity, global adaptability.

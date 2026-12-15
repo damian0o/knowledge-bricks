@@ -12,7 +12,7 @@ No privileged reference system exists. There is no single "correct" architecture
 
 ## What it does NOT mean
 
-It does not license "anything goes." It means authority must be *earned* by operator composition in context, not assumed. The agent constructs a local frame with [O1_FOUNDATION](/eos/operators/o1-foundation.md), then may dissolve it with [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) — knowing the frame was never absolute.
+It does not license "anything goes." It means authority must be *earned* by operator composition in context, not assumed. The agent constructs a local frame with [O1_FOUNDATION](/eos/operators/o1-foundation.md), then may dissolve it with [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) — knowing the frame was never absolute. Evidence from [O6_ANCHORING](/eos/operators/o6-anchoring.md) does not create a privileged frame either: an anchor is authoritative only locally, and only until a better observation replaces it.
 
 ## In the document
 

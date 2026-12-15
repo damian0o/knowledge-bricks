@@ -118,7 +118,7 @@ Keep both directions in sync when editing either side.
 Each `Philosophical Tension` brick links to the thinkers who take positions on it; each named
 thinker links back with one sentence at the end of its `## Relations` section. Keep both
 directions in sync. Tension→operator links (`## Operator mapping`) are one-way by design —
-operators do not link back to tensions.
+operators do not link back to tensions. Two documented exceptions: O6_ANCHORING links the Embodied ↔ Symbolic and Testimony ↔ Observation tensions it was derived from, and `eos/substrate.md` links tensions one-way as diagnoses.
 
 ### Arc edges (the synthesis node)
 

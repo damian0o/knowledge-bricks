@@ -25,8 +25,7 @@ concepts *are* and where meaning comes from. This bundle makes those positions e
   Deleuze → O3, Foucault/Derrida → O5, Harnad/Peirce → O6) links forward to its operator, and the operator links back.
 
 Start reading at **[index.md](index.md)** — it offers five curated paths in. If you work with AI agents, start with
-**[eos/substrate.md](eos/substrate.md)**: EOS runs on a language model, and each operator answers
-one of that model's limits. The one node the
+**[eos/substrate.md](eos/substrate.md)**: EOS runs on a language model, and most of its operators answer one of that model's limits. The one node the
 graph deliberately leaves unwritten is the "next step for philosophy to resolve": the empty socket
 the whole graph points at.
 
