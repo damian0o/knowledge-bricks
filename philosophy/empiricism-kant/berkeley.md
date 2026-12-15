@@ -16,3 +16,5 @@ There is no material substance. What exists are spirits (minds) and the ideas th
 Berkeley **reacts against** [John Locke](/philosophy/empiricism-kant/locke.md), rejecting material substance and the primary/secondary quality distinction. He **opposes** the materialism of [Thomas Hobbes](/philosophy/empiricism-kant/hobbes.md) and the absolute space and matter of [Isaac Newton](/philosophy/physics-of-reality/newton.md). He was **influenced by** [Nicolas Malebranche](/philosophy/medieval-rationalist/malebranche.md) (vision in God). He in turn **influenced** [David Hume](/philosophy/empiricism-kant/hume.md) and [Immanuel Kant](/philosophy/empiricism-kant/kant.md), who defined his transcendental idealism partly against Berkeley's "dogmatic idealism."
 
 He **anchors** the Mind-dependent pole of the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md).
+
+He **opposes** Locke from the Fidelity pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md): there are no abstract general ideas, only particulars standing for others.

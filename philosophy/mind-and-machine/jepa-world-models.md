@@ -37,3 +37,5 @@ It **mediates** the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodie
 is grounded in perception rather than text, but it perceives without a body. Action enters only
 as a later addition, not as the ground of meaning that
 [Merleau-Ponty](/philosophy/nineteenth-twentieth/merleau-ponty.md) describes.
+
+It **takes-position** on the Compression pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md): by design it keeps the predictable structure and drops the rest.

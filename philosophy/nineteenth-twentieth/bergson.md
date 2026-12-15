@@ -14,3 +14,5 @@ Duration (durée) and élan vital — reality as creative becoming.
 
 ## Relations
 Bergson **influenced** [William James](/philosophy/nineteenth-twentieth/james.md), who championed *Creative Evolution* (the two exchanged warm admiration, but the documented influence runs this way), and reacts against Herbert Spencer's mechanistic evolution. He **opposes** [Albert Einstein](/philosophy/physics-of-reality/einstein.md) on the nature of time (their 1922 debate). He **influenced** [Alfred North Whitehead](/philosophy/nineteenth-twentieth/whitehead.md).
+
+He **takes-position** on the Fidelity pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md): the intellect cuts continuous duration into still frames.

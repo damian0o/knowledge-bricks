@@ -18,3 +18,5 @@ Locke **reacts against** the innatism of [René Descartes](/philosophy/medieval-
 He **takes-position** on the Mind-independent pole of the [Mind-dependent ↔ Mind-independent tension](/philosophy/tensions/mind-independence.md) for primary qualities.
 
 He **takes-position** on the Embodied pole of the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): all ideas come from sensation and reflection.
+
+He **takes-position** on the Compression pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md): general ideas are formed by abstraction, since a name for every particular would be impossible and useless.

@@ -12,3 +12,4 @@ tasks that author them.
 * [One ↔ Many](/philosophy/tensions/one-many.md) - is plurality grounded in a single reality, or fundamental?
 * [Testimony ↔ Observation](/philosophy/tensions/testimony-observation.md) - when report and instrument disagree, which is the world?
 * [Embodied ↔ Symbolic](/philosophy/tensions/embodied-symbolic.md) - does understanding the world require a body in contact with it, or can symbols alone give it?
+* [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md) - is understanding faithful retention of particulars, or the compression that discards them?

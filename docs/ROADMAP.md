@@ -55,6 +55,13 @@ the way the graph reads philosophers: what each takes reality to be, given what 
 - [ ] Meaning without reference vs form without meaning (Piantadosi & Hill vs Bender & Koller):
   candidates for bricks or for a sub-axis of their own.
 - [ ] Reinforcement learning: reality as what rewards. Does it need its own axis (value ↔ fact)?
+- [x] Information layer: Shannon, Kolmogorov, Borges, Popper, plus the Compression ↔ Fidelity
+  axis, prompted by Gurwinder's essay on AI text. (Shipped 2026-12-15.)
+- [ ] Lossy compression and homogenization: Ted Chiang's "ChatGPT is a blurry JPEG of the web"
+  (2023), model collapse, and cultural homogenization as the Compression pole's failure mode.
+  Candidate brick or a section of the LLM brick.
+- [ ] Meaning as authored intent vs meaning made by the reader (Pierre Menard, Derrida,
+  Bender & Koller). Possibly its own axis (Author ↔ Reader).
 - [ ] Decide how this layer connects to EOS itself. EOS is a reasoning layer for an LLM agent, so
   the LLM brick is in a sense describing the system that runs the operators. Open question,
   no node yet.

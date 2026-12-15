@@ -14,3 +14,5 @@ Perspectivism and will to power (with the thought of eternal recurrence).
 
 ## Relations
 Nietzsche was **influenced by** [Arthur Schopenhauer](/philosophy/nineteenth-twentieth/schopenhauer.md) but **reacts against** his pessimism and resignation, affirming life and striving instead. He also **reacts against** the rational teleology of [G.W.F. Hegel](/philosophy/nineteenth-twentieth/hegel.md). He **influenced** [Martin Heidegger](/philosophy/nineteenth-twentieth/heidegger.md).
+
+He **radicalizes** the Fidelity pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md): every concept arises by equating what is unequal.

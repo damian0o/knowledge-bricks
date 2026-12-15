@@ -4,7 +4,7 @@ okf_version: "0.1"
 
 # knowledge-bricks — the EOS Knowledge Base
 
-*95 concepts · 7 grounding thinkers · 6 operators · 3 axioms · 9 philosophy clusters*
+*100 concepts · 7 grounding thinkers · 6 operators · 3 axioms · 10 philosophy clusters*
 
 **The problem this bundle works on is philosophical: what is reality, and how can a reasoning
 agent operate on concepts when no fixed grounding for them exists?** Twenty-five centuries of

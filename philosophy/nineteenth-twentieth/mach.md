@@ -14,3 +14,5 @@ Elements / sensations and the "economy of thought"; Mach's principle — inertia
 
 ## Relations
 Mach **refines** the relationalism of [Gottfried Leibniz](/philosophy/medieval-rationalist/leibniz.md) and **reacts against** the absolute space and time of [Isaac Newton](/philosophy/physics-of-reality/newton.md). He **influenced** [Albert Einstein](/philosophy/physics-of-reality/einstein.md) (Mach's principle and the critique of absolute frames), the Vienna Circle, [William James](/philosophy/nineteenth-twentieth/james.md), and [Bertrand Russell](/philosophy/nineteenth-twentieth/russell.md).
+
+He **takes-position** on the Compression pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md): scientific laws are economical summaries of experience.

@@ -28,12 +28,13 @@ philosophy/                 the foundation graph (conceptions of reality)
   ancient/                  Parmenides → Plotinus, Sextus Empiricus
   medieval-rationalist/     Augustine → Leibniz
   empiricism-kant/          Bacon → Kant
-  nineteenth-twentieth/     Hegel → Putnam (incl. Merleau-Ponty)
+  nineteenth-twentieth/     Hegel → Putnam (incl. Merleau-Ponty, Popper)
   poststructuralist/        Latour, Foucault, Deleuze, Derrida
-  tensions/                 cross-era dialectical axes (Being↔Becoming … Embodied↔Symbolic)
+  tensions/                 cross-era dialectical axes (Being↔Becoming … Compression↔Fidelity)
   physics-of-reality/       Newton → Bell, the Measurement Problem
   cross-cultural/           Dependent Origination → Ubuntu (10 non-Western bricks)
   mind-and-machine/         Turing → Harnad, plus LLMs vs JEPA/world models as models of reality
+  information/              Shannon, Kolmogorov, Borges — information, compression, meaning
   arc.md                    the Synthesis node — the graph read as one story
 docs/superpowers/           design specs & implementation plans — process artifacts, not the bundle
 docs/sources/               outside material that prompted bundle changes (posts, threads) — not the bundle

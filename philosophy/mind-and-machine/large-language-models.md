@@ -37,3 +37,5 @@ perception rather than in discourse.
 It **takes-position** on the Symbolic pole of the
 [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): the most complete
 attempt yet to see how far the world can be learned from what is said about it.
+
+It **takes-position** on the Compression pole of the [Compression ↔ Fidelity tension](/philosophy/tensions/compression-fidelity.md), and shows its risk. A model of a culture's text tends to reproduce the culture's most common patterns. And as [Borges](/philosophy/information/borges.md)'s Pierre Menard suggests, its text arrives with no author whose intent a reader could reconstruct.
