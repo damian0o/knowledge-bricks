@@ -14,7 +14,7 @@ synthesis. Seven of these thinkers ground the [EOS operators](/eos/index.md).
 * [Empiricism / Kant](/philosophy/empiricism-kant/index.md) - Bacon, Hobbes, Locke, Berkeley, Hume, Reid, Kant *(grounds O1_FOUNDATION)*
 
 ## Nineteenth & Twentieth Century
-* [19th–20th century](/philosophy/nineteenth-twentieth/index.md) - Hegel, Schopenhauer, Marx, Nietzsche, Mach, Peirce, James, Bergson, Husserl, Whitehead, Russell, Wittgenstein *(grounds O3)*, Heidegger, Quine *(grounds O4)*, Putnam
+* [19th–20th century](/philosophy/nineteenth-twentieth/index.md) - Hegel, Schopenhauer, Marx, Nietzsche, Mach, Peirce, James, Bergson, Husserl, Whitehead, Russell, Wittgenstein *(grounds O3)*, Heidegger, Merleau-Ponty, Quine *(grounds O4)*, Putnam
 
 ## Poststructuralist & STS
 * [Poststructuralist](/philosophy/poststructuralist/index.md) - Latour *(grounds O4)*, Foucault *(grounds O5)*, Deleuze *(grounds O3 + dynamics)*, Derrida *(grounds O5)*
@@ -22,8 +22,11 @@ synthesis. Seven of these thinkers ground the [EOS operators](/eos/index.md).
 ## Physics of Reality
 * [Physics of reality](/philosophy/physics-of-reality/index.md) - Newton, Einstein, Bohr, Heisenberg, Schrödinger, Everett, Bohm, Bell, and the Measurement Problem
 
+## Mind and Machine
+* [Mind and machine](/philosophy/mind-and-machine/index.md) - Turing, Searle, Dreyfus, Harnad, plus LLMs and JEPA/world models read as implicit models of reality: can symbol manipulation alone be understanding?
+
 ## Tensions
-* [Tensions](/philosophy/tensions/index.md) - cross-era dialectical axes (Being↔Becoming … Testimony↔Observation) on which thinkers take positions; each maps onto EOS operators
+* [Tensions](/philosophy/tensions/index.md) - cross-era dialectical axes (Being↔Becoming … Embodied↔Symbolic) on which thinkers take positions; each maps onto EOS operators
 
 ## Synthesis
 * [The Arc](/philosophy/arc.md) - the graph read as one story: grounds proposed → relocated → dissolved, with the EOS axioms as the inheritance

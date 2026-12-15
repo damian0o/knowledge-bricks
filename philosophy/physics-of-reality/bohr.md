@@ -25,3 +25,5 @@ interpretation. He is the figure that [Schrödinger](/philosophy/physics-of-real
 and [Bell](/philosophy/physics-of-reality/bell.md) each **react against**.
 
 He **takes-position** on the Anti-realist pole of the [Realism ↔ Anti-realism tension](/philosophy/tensions/realism-antirealism.md), against Einstein.
+
+He **marks** the physical limit of the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): experiments must be described in classical concepts the quantum world does not fit.

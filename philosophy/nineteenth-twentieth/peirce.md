@@ -16,3 +16,5 @@ The pragmatic maxim and pragmaticism — meaning and reality fixed by the ideal 
 Peirce **refines** [Immanuel Kant](/philosophy/empiricism-kant/kant.md) and **influenced** [William James](/philosophy/nineteenth-twentieth/james.md) — though he later renamed his own view "pragmaticism" to **react against** James's looser version. He **influenced** [Hilary Putnam](/philosophy/nineteenth-twentieth/putnam.md).
 
 He **takes-position** on the Observation pole of the [Testimony ↔ Observation tension](/philosophy/tensions/testimony-observation.md): the real is what inquiry converges on.
+
+He **refines** the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): a symbol signifies by convention, an index by a real connection to its object.

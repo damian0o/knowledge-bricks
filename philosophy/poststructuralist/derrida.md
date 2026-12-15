@@ -21,6 +21,8 @@ Derrida is **influenced by** [Husserl's phenomenology](/philosophy/nineteenth-tw
 (which he reads against itself), by [Heidegger's destruction of metaphysics](/philosophy/nineteenth-twentieth/heidegger.md),
 and by [Nietzsche's assault on fixed truth](/philosophy/nineteenth-twentieth/nietzsche.md).
 
+He **destabilizes** the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): the world behind the symbols is never reached as a meaning outside signs and contexts.
+
 ## Grounds
 Derrida grounds the **radical dimension** of
 [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) — the most dangerous

@@ -36,8 +36,28 @@ the highest-value moves, grouped by theme. Tick items as they ship; add new idea
   the deliberately-empty "next step for philosophy" socket. (Shipped 2026-08-04: philosophy/arc.md,
   type Synthesis, 20 one-way anchors, socket untouched.)
 - [x] More cross-cultural breadth (e.g. Confucius, Ibn ʿArabī, Ubuntu/relational ontologies). (Shipped 2026-08-13: Ibn ʿArabī, Ubuntu, Dōgen, Zhu Xi, Confucius — cluster now 10 bricks, four new tension positions.)
+- [x] **Embodied ↔ Symbolic axis + mind-and-machine cluster** (Turing, Searle, Dreyfus, Harnad,
+  plus Merleau-Ponty). The axis came from a December 2026 X debate on text-only LLMs. (Shipped
+  2026-12-15.)
+- [ ] Read the rest of that X thread (needs a logged-in browser; only 3 of ~49 replies were read)
+  and add any new positions — see `docs/sources/2026-12-15-x-llm-grounding-debate.md`.
 - [ ] Decide how/whether to frame the empty "next step for philosophy to resolve" node as an
   explicit open-question node (currently intentionally absent).
+
+## AI direction (architectures as models of reality)
+Grow `mind-and-machine/` from "can machines understand?" into a layer that reads AI architectures
+the way the graph reads philosophers: what each takes reality to be, given what it predicts.
+- [x] LLMs vs JEPA/world models: the first pair, on the Embodied ↔ Symbolic axis. (Shipped 2026-12-15.)
+- [ ] Embodied robotics: Brooks (1991) argued for using the world as its own model (the phrase "the world is its own best model" comes from his "Intelligence Without Reason"): the body-first pole as
+  engineering, which completes the axis from the Embodied side.
+- [ ] Predictive processing (the brain as a prediction machine): links JEPA back to Hume and to
+  the measurement/observation axes.
+- [ ] Meaning without reference vs form without meaning (Piantadosi & Hill vs Bender & Koller):
+  candidates for bricks or for a sub-axis of their own.
+- [ ] Reinforcement learning: reality as what rewards. Does it need its own axis (value ↔ fact)?
+- [ ] Decide how this layer connects to EOS itself. EOS is a reasoning layer for an LLM agent, so
+  the LLM brick is in a sense describing the system that runs the operators. Open question,
+  no node yet.
 
 ## Product (the okf-to-astro tool)
 - [ ] **Extract `okf-to-astro` into its own repo / npm package / GitHub Action** — the stated

@@ -17,5 +17,7 @@ Kant **synthesizes** the empiricism of [David Hume](/philosophy/empiricism-kant/
 
 He **mediates** the [Realism ↔ Anti-realism tension](/philosophy/tensions/realism-antirealism.md): empirical realism inside transcendental idealism.
 
+He **mediates** the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md): thoughts without content are empty, intuitions without concepts are blind.
+
 ## Grounds
 Kant grounds **[O1_FOUNDATION](/eos/operators/o1-foundation.md)**: stability must be *constructed* as the precondition for any transformation. Just as coherent experience is impossible without a priori cognitive structure, no concept can be questioned (O5) before it is first grounded (O1) — "you cannot refactor what you do not first understand."

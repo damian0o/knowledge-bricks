@@ -18,7 +18,7 @@ stabilizing, renaming, re-relating, dissolving them. Each move silently takes a 
 concepts *are* and where meaning comes from. This bundle makes those positions explicit:
 
 - **[philosophy/](philosophy/index.md)** — how thinkers from Parmenides to Bell conceived what
-  reality fundamentally is: eight clusters (ancient → quantum, plus cross-cultural and a layer of
+  reality fundamentally is: nine clusters (ancient → quantum, plus cross-cultural, mind-and-machine, and a layer of
   cross-era dialectical *tensions*), linked as a web of influence, reaction, and synthesis.
 - **[eos/](eos/index.md)** — the operators, axioms, and dynamics of the reasoning layer itself.
 - **The spine** — each operator-grounding thinker (Kant → O1, Quine/Latour → O4, Wittgenstein/

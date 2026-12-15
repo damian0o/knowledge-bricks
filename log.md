@@ -1,5 +1,12 @@
 # Change Log
 
+## 2026-12-15
+
+* **Creation** — Added two architecture bricks to `mind-and-machine/`. "Large Language Models — Reality as What Is Said" sits on the Symbolic pole. "JEPA and World Models — Reality as What Is Predictable" mediates, because it is grounded in perception but has no body. The comparison is carried by their mutual contrast edges and by two new positions on the Embodied ↔ Symbolic axis. The upstream trigger, an unverified Dec 2026 "JEPA solved" announcement, is recorded only in `docs/sources/`. Stats are now 93→95.
+* **Creation** — Added the Embodied ↔ Symbolic tension axis: does understanding the world need a body in contact with it, or can symbols alone give it? It entered the graph from a December 2026 public debate over whether text-only LLMs understand the physical world (source note in `docs/sources/`). Positions: Merleau-Ponty, Dreyfus, Harnad, Locke, Kant, Hume, Peirce, Wittgenstein, Turing, Searle, Bohr, Derrida. Mappings: O3, O5 together with the no-fixed-grounding axiom, and O1.
+* **Creation** — Opened the `philosophy/mind-and-machine/` cluster with Turing (imitation game), Searle (Chinese Room), Dreyfus (skilled coping) and Harnad (symbol grounding problem), and added Merleau-Ponty (primacy of perception) to the 19th–20th century cluster. New claims were checked against SEP/IEP. Where those do not cover a claim (Dreyfus's sources, Harnad's debt to Searle, Turing's closing passage), the primary works are relied on, and the wording was hedged where the sources only show kinship.
+* **Update** — Back-links to the new axis from Locke, Hume, Kant, Peirce, Wittgenstein, Bohr and Derrida. Heidegger and Husserl now link to Merleau-Ponty (and Heidegger to Dreyfus). Stats are now 87→93 concepts and 8→9 clusters. Updated the layout in AGENTS.md and README, and gave the new cluster a colour in the site graph.
+
 ## 2026-08-20
 
 * **Update** — Added the comparative relationship verbs (parallels / resonates / anticipates / contrasts) to the AGENTS.md linking vocabulary; the accuracy pass and the cross-cultural bricks already used them to avoid overclaiming influence, and the rulebook now matches the corpus.

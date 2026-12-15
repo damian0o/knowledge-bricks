@@ -20,5 +20,6 @@ After Kant, reality is reconceived again and again: as Spirit, as Will, as matte
 * [Bertrand Russell — Logical Atomism](/philosophy/nineteenth-twentieth/russell.md) - Reality is atomic facts mirrored by logical language.
 * [Ludwig Wittgenstein — Picture Theory & Language-Games](/philosophy/nineteenth-twentieth/wittgenstein.md) - Meaning is use within a language-game. Grounds O3_LINGUISTIC_SHIFT.
 * [Martin Heidegger — Fundamental Ontology](/philosophy/nineteenth-twentieth/heidegger.md) - Reality disclosed through the question of Being and Dasein.
+* [Maurice Merleau-Ponty — The Primacy of Perception](/philosophy/nineteenth-twentieth/merleau-ponty.md) - The world is first grasped by the lived, moving body.
 * [W.V.O. Quine — Ontological Relativity & Holism](/philosophy/nineteenth-twentieth/quine.md) - To be is to be the value of a bound variable. Grounds O4_RELATIONALIZATION.
 * [Hilary Putnam — Internal Realism](/philosophy/nineteenth-twentieth/putnam.md) - Objects exist only relative to a conceptual scheme.

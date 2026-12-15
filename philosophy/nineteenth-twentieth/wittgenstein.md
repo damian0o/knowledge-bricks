@@ -15,5 +15,7 @@ The picture theory of meaning (Tractatus) giving way to meaning-as-use and langu
 ## Relations
 Wittgenstein was **influenced by** [Bertrand Russell](/philosophy/nineteenth-twentieth/russell.md) and Frege in his early logical work, then **reacts against** his own earlier picture theory in the later philosophy. He **influenced** [Hilary Putnam](/philosophy/nineteenth-twentieth/putnam.md) and the Vienna Circle.
 
+He **takes-position** on both poles of the [Embodied ↔ Symbolic tension](/philosophy/tensions/embodied-symbolic.md) in turn: the picture theory on the Symbolic side, meaning in a form of life on the side of shared practice.
+
 ## Grounds
 Wittgenstein grounds **[O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md)**: meaning is use within a language-game. The operator transforms a concept by reframing it in the domain language that fixes its sense — "Repository" in a DDD context and in a CRUD app are two different language-games, and the agent must know which one it is playing.
