@@ -372,6 +372,48 @@
       "url": "/philosophy/medieval-rationalist/spinoza/"
     },
     {
+      "id": "philosophy/mind-and-machine/dreyfus",
+      "label": "Hubert Dreyfus — What Computers Can't Do",
+      "type": "Philosophical Model of Reality",
+      "cluster": "mind-and-machine",
+      "url": "/philosophy/mind-and-machine/dreyfus/"
+    },
+    {
+      "id": "philosophy/mind-and-machine/harnad",
+      "label": "Stevan Harnad — The Symbol Grounding Problem",
+      "type": "Philosophical Model of Reality",
+      "cluster": "mind-and-machine",
+      "url": "/philosophy/mind-and-machine/harnad/"
+    },
+    {
+      "id": "philosophy/mind-and-machine/jepa-world-models",
+      "label": "JEPA and World Models — Reality as What Is Predictable",
+      "type": "Philosophical Model of Reality",
+      "cluster": "mind-and-machine",
+      "url": "/philosophy/mind-and-machine/jepa-world-models/"
+    },
+    {
+      "id": "philosophy/mind-and-machine/large-language-models",
+      "label": "Large Language Models — Reality as What Is Said",
+      "type": "Philosophical Model of Reality",
+      "cluster": "mind-and-machine",
+      "url": "/philosophy/mind-and-machine/large-language-models/"
+    },
+    {
+      "id": "philosophy/mind-and-machine/searle",
+      "label": "John Searle — The Chinese Room",
+      "type": "Philosophical Model of Reality",
+      "cluster": "mind-and-machine",
+      "url": "/philosophy/mind-and-machine/searle/"
+    },
+    {
+      "id": "philosophy/mind-and-machine/turing",
+      "label": "Alan Turing — The Imitation Game",
+      "type": "Philosophical Model of Reality",
+      "cluster": "mind-and-machine",
+      "url": "/philosophy/mind-and-machine/turing/"
+    },
+    {
       "id": "philosophy/nineteenth-twentieth/bergson",
       "label": "Henri Bergson — Duration (Durée)",
       "type": "Philosophical Model of Reality",
@@ -419,6 +461,13 @@
       "type": "Philosophical Model of Reality",
       "cluster": "nineteenth-twentieth",
       "url": "/philosophy/nineteenth-twentieth/marx/"
+    },
+    {
+      "id": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "label": "Maurice Merleau-Ponty — The Primacy of Perception",
+      "type": "Philosophical Model of Reality",
+      "cluster": "nineteenth-twentieth",
+      "url": "/philosophy/nineteenth-twentieth/merleau-ponty/"
     },
     {
       "id": "philosophy/nineteenth-twentieth/nietzsche",
@@ -580,6 +629,13 @@
       "type": "Philosophical Tension",
       "cluster": "tensions",
       "url": "/philosophy/tensions/being-becoming/"
+    },
+    {
+      "id": "philosophy/tensions/embodied-symbolic",
+      "label": "Embodied ↔ Symbolic",
+      "type": "Philosophical Tension",
+      "cluster": "tensions",
+      "url": "/philosophy/tensions/embodied-symbolic/"
     },
     {
       "id": "philosophy/tensions/mind-independence",
@@ -1577,6 +1633,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/empiricism-kant/hume",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/empiricism-kant/kant",
       "target": "philosophy/empiricism-kant/hume",
       "kind": "influence"
@@ -1604,6 +1665,11 @@
     {
       "source": "philosophy/empiricism-kant/kant",
       "target": "philosophy/tensions/realism-antirealism",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/empiricism-kant/kant",
+      "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
     },
     {
@@ -1644,6 +1710,11 @@
     {
       "source": "philosophy/empiricism-kant/locke",
       "target": "philosophy/tensions/mind-independence",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/empiricism-kant/locke",
+      "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
     },
     {
@@ -1947,6 +2018,141 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/mind-and-machine/dreyfus",
+      "target": "philosophy/nineteenth-twentieth/heidegger",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/dreyfus",
+      "target": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/dreyfus",
+      "target": "philosophy/mind-and-machine/searle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/dreyfus",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/harnad",
+      "target": "philosophy/mind-and-machine/searle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/harnad",
+      "target": "philosophy/empiricism-kant/locke",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/harnad",
+      "target": "philosophy/mind-and-machine/turing",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/harnad",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/mind-and-machine/large-language-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/mind-and-machine/turing",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/empiricism-kant/hume",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/mind-and-machine/turing",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/mind-and-machine/searle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/nineteenth-twentieth/wittgenstein",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/mind-and-machine/jepa-world-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/searle",
+      "target": "philosophy/mind-and-machine/turing",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/searle",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/searle",
+      "target": "philosophy/mind-and-machine/dreyfus",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/searle",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/turing",
+      "target": "philosophy/mind-and-machine/searle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/turing",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/turing",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/nineteenth-twentieth/bergson",
       "target": "philosophy/nineteenth-twentieth/james",
       "kind": "influence"
@@ -1992,6 +2198,16 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/nineteenth-twentieth/heidegger",
+      "target": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/heidegger",
+      "target": "philosophy/mind-and-machine/dreyfus",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/nineteenth-twentieth/husserl",
       "target": "philosophy/nineteenth-twentieth/james",
       "kind": "influence"
@@ -1999,6 +2215,11 @@
     {
       "source": "philosophy/nineteenth-twentieth/husserl",
       "target": "philosophy/nineteenth-twentieth/heidegger",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/husserl",
+      "target": "philosophy/nineteenth-twentieth/merleau-ponty",
       "kind": "influence"
     },
     {
@@ -2067,6 +2288,31 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "target": "philosophy/nineteenth-twentieth/husserl",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "target": "philosophy/nineteenth-twentieth/heidegger",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "target": "philosophy/empiricism-kant/locke",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "target": "philosophy/mind-and-machine/dreyfus",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/nineteenth-twentieth/nietzsche",
       "target": "philosophy/nineteenth-twentieth/schopenhauer",
       "kind": "influence"
@@ -2099,6 +2345,11 @@
     {
       "source": "philosophy/nineteenth-twentieth/peirce",
       "target": "philosophy/tensions/testimony-observation",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/peirce",
+      "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
     },
     {
@@ -2203,6 +2454,11 @@
     },
     {
       "source": "philosophy/nineteenth-twentieth/wittgenstein",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/wittgenstein",
       "target": "eos/operators/o3-linguistic-shift",
       "kind": "grounding"
     },
@@ -2269,6 +2525,11 @@
     {
       "source": "philosophy/physics-of-reality/bohr",
       "target": "philosophy/tensions/realism-antirealism",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/physics-of-reality/bohr",
+      "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
     },
     {
@@ -2429,6 +2690,11 @@
     {
       "source": "philosophy/poststructuralist/derrida",
       "target": "philosophy/nineteenth-twentieth/nietzsche",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/poststructuralist/derrida",
+      "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
     },
     {
@@ -2594,6 +2860,101 @@
     {
       "source": "philosophy/tensions/being-becoming",
       "target": "philosophy/tensions/one-many",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/nineteenth-twentieth/merleau-ponty",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/mind-and-machine/dreyfus",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/empiricism-kant/locke",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/empiricism-kant/kant",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/empiricism-kant/hume",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/nineteenth-twentieth/peirce",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/nineteenth-twentieth/wittgenstein",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/mind-and-machine/turing",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/mind-and-machine/searle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/mind-and-machine/large-language-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/mind-and-machine/jepa-world-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/physics-of-reality/bohr",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/poststructuralist/derrida",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "eos/operators/o3-linguistic-shift",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "eos/operators/o5-de-referentialization",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "eos/axioms/no-fixed-grounding",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "eos/operators/o1-foundation",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/embodied-symbolic",
+      "target": "philosophy/tensions/testimony-observation",
       "kind": "influence"
     },
     {
