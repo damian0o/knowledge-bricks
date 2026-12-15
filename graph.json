@@ -288,6 +288,27 @@
       "url": "/philosophy/empiricism-kant/reid/"
     },
     {
+      "id": "philosophy/information/borges",
+      "label": "Jorge Luis Borges — The Library of Babel and Funes",
+      "type": "Philosophical Model of Reality",
+      "cluster": "information",
+      "url": "/philosophy/information/borges/"
+    },
+    {
+      "id": "philosophy/information/kolmogorov",
+      "label": "Andrey Kolmogorov — Information as the Shortest Description",
+      "type": "Philosophical Model of Reality",
+      "cluster": "information",
+      "url": "/philosophy/information/kolmogorov/"
+    },
+    {
+      "id": "philosophy/information/shannon",
+      "label": "Claude Shannon — Information as Surprise",
+      "type": "Philosophical Model of Reality",
+      "cluster": "information",
+      "url": "/philosophy/information/shannon/"
+    },
+    {
       "id": "philosophy/medieval-rationalist/al-ghazali",
       "label": "Al-Ghazali — Occasionalist contingency",
       "type": "Philosophical Model of Reality",
@@ -484,6 +505,13 @@
       "url": "/philosophy/nineteenth-twentieth/peirce/"
     },
     {
+      "id": "philosophy/nineteenth-twentieth/popper",
+      "label": "Karl Popper — Falsifiability and Bold Conjecture",
+      "type": "Philosophical Model of Reality",
+      "cluster": "nineteenth-twentieth",
+      "url": "/philosophy/nineteenth-twentieth/popper/"
+    },
+    {
       "id": "philosophy/nineteenth-twentieth/putnam",
       "label": "Hilary Putnam — Internal Realism",
       "type": "Philosophical Model of Reality",
@@ -629,6 +657,13 @@
       "type": "Philosophical Tension",
       "cluster": "tensions",
       "url": "/philosophy/tensions/being-becoming/"
+    },
+    {
+      "id": "philosophy/tensions/compression-fidelity",
+      "label": "Compression ↔ Fidelity",
+      "type": "Philosophical Tension",
+      "cluster": "tensions",
+      "url": "/philosophy/tensions/compression-fidelity/"
     },
     {
       "id": "philosophy/tensions/embodied-symbolic",
@@ -1583,6 +1618,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/empiricism-kant/berkeley",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/empiricism-kant/hobbes",
       "target": "philosophy/empiricism-kant/bacon",
       "kind": "influence"
@@ -1718,6 +1758,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/empiricism-kant/locke",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/empiricism-kant/reid",
       "target": "philosophy/empiricism-kant/hume",
       "kind": "influence"
@@ -1735,6 +1780,81 @@
     {
       "source": "philosophy/empiricism-kant/reid",
       "target": "philosophy/tensions/testimony-observation",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/borges",
+      "target": "philosophy/empiricism-kant/locke",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/borges",
+      "target": "philosophy/empiricism-kant/berkeley",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/borges",
+      "target": "philosophy/information/kolmogorov",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/borges",
+      "target": "philosophy/mind-and-machine/large-language-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/borges",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/kolmogorov",
+      "target": "philosophy/information/shannon",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/kolmogorov",
+      "target": "philosophy/nineteenth-twentieth/mach",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/kolmogorov",
+      "target": "philosophy/medieval-rationalist/ockham",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/kolmogorov",
+      "target": "philosophy/information/borges",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/kolmogorov",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/shannon",
+      "target": "philosophy/information/kolmogorov",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/shannon",
+      "target": "philosophy/mind-and-machine/large-language-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/shannon",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/shannon",
+      "target": "philosophy/mind-and-machine/searle",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/information/shannon",
+      "target": "philosophy/tensions/compression-fidelity",
       "kind": "influence"
     },
     {
@@ -2088,6 +2208,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/mind-and-machine/jepa-world-models",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/mind-and-machine/large-language-models",
       "target": "philosophy/mind-and-machine/turing",
       "kind": "influence"
@@ -2115,6 +2240,16 @@
     {
       "source": "philosophy/mind-and-machine/large-language-models",
       "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/mind-and-machine/large-language-models",
+      "target": "philosophy/information/borges",
       "kind": "influence"
     },
     {
@@ -2165,6 +2300,11 @@
     {
       "source": "philosophy/nineteenth-twentieth/bergson",
       "target": "philosophy/nineteenth-twentieth/whitehead",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/bergson",
+      "target": "philosophy/tensions/compression-fidelity",
       "kind": "influence"
     },
     {
@@ -2283,6 +2423,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/nineteenth-twentieth/mach",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/nineteenth-twentieth/marx",
       "target": "philosophy/nineteenth-twentieth/hegel",
       "kind": "influence"
@@ -2328,6 +2473,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/nineteenth-twentieth/nietzsche",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "influence"
+    },
+    {
       "source": "philosophy/nineteenth-twentieth/peirce",
       "target": "philosophy/empiricism-kant/kant",
       "kind": "influence"
@@ -2350,6 +2500,26 @@
     {
       "source": "philosophy/nineteenth-twentieth/peirce",
       "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/popper",
+      "target": "philosophy/empiricism-kant/hume",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/popper",
+      "target": "philosophy/nineteenth-twentieth/peirce",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/popper",
+      "target": "philosophy/information/shannon",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/popper",
+      "target": "philosophy/tensions/compression-fidelity",
       "kind": "influence"
     },
     {
@@ -2860,6 +3030,86 @@
     {
       "source": "philosophy/tensions/being-becoming",
       "target": "philosophy/tensions/one-many",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/information/kolmogorov",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/information/shannon",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/nineteenth-twentieth/mach",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/empiricism-kant/locke",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/empiricism-kant/berkeley",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/nineteenth-twentieth/nietzsche",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/nineteenth-twentieth/bergson",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/information/borges",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/nineteenth-twentieth/popper",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/mind-and-machine/jepa-world-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/mind-and-machine/large-language-models",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "eos/operators/o1-foundation",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "eos/operators/o5-de-referentialization",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "eos/axioms/meaning-from-transformation",
+      "kind": "grounding"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/tensions/being-becoming",
+      "kind": "influence"
+    },
+    {
+      "source": "philosophy/tensions/compression-fidelity",
+      "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
     },
     {
