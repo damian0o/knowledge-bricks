@@ -78,7 +78,7 @@ can be deeply wrong.
   The axis asks whether some ground is needed anyway.
 - [O6_ANCHORING](/eos/operators/o6-anchoring.md) maps-onto the Embodied pole in working form: it
   adds indices to a reasoning made of symbols, tying claims to execution, measurement or a
-  person's confirmation. Whether that counts as grounding, or only as better calibration, is the
+  person's direct check. Whether that counts as grounding, or only as better calibration, is the
   question this axis leaves open.
 
 ## Relations

@@ -24,9 +24,9 @@ weakest, and to build the counterweights into how it reasons.
 | Limit of the substrate | Named by | Countered by |
 |---|---|---|
 | Its symbols point only to other symbols | [Embodied ↔ Symbolic](/philosophy/tensions/embodied-symbolic.md), [Harnad](/philosophy/mind-and-machine/harnad.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md) |
-| It knows the world only through testimony, never by observing it | [Testimony ↔ Observation](/philosophy/tensions/testimony-observation.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md), after [O1_FOUNDATION](/eos/operators/o1-foundation.md) names the frame |
-| It drifts toward the statistical mean; "best practice" is also the most frequent pattern | [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md) | [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
-| Fluent text can pass for understanding (the compressible mistaken for the compressive) | [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md), [Popper](/philosophy/nineteenth-twentieth/popper.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md) (a checkable claim), [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
+| It knows the world only through testimony, unless a tool lets it observe | [Testimony ↔ Observation](/philosophy/tensions/testimony-observation.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md), after [O1_FOUNDATION](/eos/operators/o1-foundation.md) names the frame |
+| It drifts toward the statistical mean; "best practice" is also the most frequent pattern | [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md), [Foucault](/philosophy/poststructuralist/foucault.md), [Derrida](/philosophy/poststructuralist/derrida.md) | [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
+| Fluent text can pass for understanding (the compressible mistaken for the compressive) | [Compression ↔ Fidelity](/philosophy/tensions/compression-fidelity.md), [large language models](/philosophy/mind-and-machine/large-language-models.md) | [O6_ANCHORING](/eos/operators/o6-anchoring.md) (a checkable claim), [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md) |
 | Its text has no speaker; meaning is borrowed from whoever reads it | [Harnad](/philosophy/mind-and-machine/harnad.md), [Borges](/philosophy/information/borges.md) (Pierre Menard) | [O2_INTERNALIZATION](/eos/operators/o2-internalization.md): the user supplies the intent |
 | The same word means different things in different practices | [Wittgenstein](/philosophy/nineteenth-twentieth/wittgenstein.md) | [O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md) |
 | It treats a concept as an isolated token rather than a node in a system | [Quine](/philosophy/nineteenth-twentieth/quine.md), [Latour](/philosophy/poststructuralist/latour.md) | [O4_RELATIONALIZATION](/eos/operators/o4-relationalization.md) |
@@ -38,12 +38,13 @@ find the row it falls under, and apply that row's counterweight.
 ## Why the philosophy
 
 For people working with such agents: the philosophy in this bundle is not decoration. Each
-tradition the operators are grounded in diagnosed one of these limits long before language
+tradition the operators draw on diagnosed one of these limits long before language
 models existed.
 - Harnad and Peirce asked how signs reach what they are about.
 - Wittgenstein showed that meaning lives in practices.
 - Quine and Latour showed that nothing holds alone.
-- Foucault and Derrida showed how a dominant discourse passes for truth.
+- Foucault showed how a dominant discourse passes for truth, and Derrida that no sign reaches
+  a meaning outside signs.
 - Popper showed how a theory that fits everything says nothing.
 
 The operators turn those diagnoses into discipline for a system that has each weakness by

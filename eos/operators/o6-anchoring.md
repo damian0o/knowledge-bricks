@@ -14,8 +14,8 @@ O6_ANCHORING : C → C + evidence_anchor
 
 An anchoring operator. It attaches evidence that was produced outside the model's own text to a
 concept or a claim about the world. Valid anchors are execution output, a test result, a read of
-the actual file or system state, a measurement, or confirmation from a person who has access to
-the thing in question. Two things are not anchors: re-reading one's own reasoning, and another
+the actual file or system state, a measurement, or a direct check by a person who has access to the thing in question, recorded as their
+observation and not as their summary. Two things are not anchors: re-reading one's own reasoning, and another
 model agreeing. Both stay inside text.
 
 > **Bundle extension.** O6 is not part of the ACA v5 specification this bundle encodes. It was
@@ -28,9 +28,8 @@ model agreeing. Both stay inside text.
 
 Run it; don't recite it. Execute the test instead of asserting it passes. Read the file instead
 of recalling it. Check the version that is actually installed. Query the running system instead
-of trusting a report about it. This is the idea of the World State / Kernel Truth layer, drafted
-in a July 2026 engineering spec kept with this bundle's design documents: user and agent
-statements are testimony, and the execution environment is the observation.
+of trusting a report about it. This is the idea of the World State / Kernel Truth layer, drafted in the July 2026 engineering spec (v4.2) kept with this bundle's design documents: accounts of what was done, by the user or by the agent, are testimony. What the execution
+environment shows, or what someone sees by checking it directly, is observation.
 
 Before claiming that a change works, state which observation would show that it does not. Then
 look.

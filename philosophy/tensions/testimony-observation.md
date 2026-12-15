@@ -47,8 +47,8 @@ exactly the point where testimony was expelled.
 ## Operator mapping
 
 - [O6_ANCHORING](/eos/operators/o6-anchoring.md) maps-onto the Observation pole in engineering
-  form: a claim about the world gets an anchor from execution, measurement or a direct read of
-  system state, not from anyone's report of it.
+  form: a claim about the world gets an anchor from execution, measurement, a direct read of
+  system state or someone's direct check, not from an account of what was done.
 - [O3_LINGUISTIC_SHIFT](/eos/operators/o3-linguistic-shift.md) operates inside every observer:
   compressing raw events into semantic descriptions is a linguistic shift, not a neutral relay.
 - [O5_DE_REFERENTIALIZATION](/eos/operators/o5-de-referentialization.md), with the axiom
