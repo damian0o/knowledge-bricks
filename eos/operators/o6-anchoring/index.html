@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>O6_ANCHORING</title><meta name="description" content="Anchoring operator that attaches evidence produced by the thing in question, not by the model, to a concept or claim before reasoning builds on it."><style>:root{--bg: #0f1115;--panel: #171a21;--fg: #e6e8ec;--muted: #9aa3b2;--accent: #6ea8fe;--grounding: #ffb454;--border: #262b35}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}a{color:var(--accent)}header.site{display:flex;gap:1.5rem;align-items:center;padding:.75rem 1.5rem;border-bottom:1px solid var(--border);background:var(--panel);position:sticky;top:0}header.site .brand{font-weight:700}header.site nav a{margin-right:1rem;text-decoration:none}main{max-width:760px;margin:0 auto;padding:2rem 1.5rem 4rem}.chip{display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:#6ea8fe26;color:var(--accent);border:1px solid rgba(110,168,254,.4)}.tags{margin:.5rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}.tags li{font-size:.72rem;color:var(--muted);border:1px solid var(--border);padding:.1rem .5rem;border-radius:4px}h1{margin:.6rem 0 .3rem;line-height:1.2}.desc{color:var(--muted);margin-top:0}article :is(h2,h3){margin-top:2rem}article table{border-collapse:collapse;margin:1rem 0;display:block;overflow-x:auto}article th,article td{border:1px solid var(--border);padding:.4rem .75rem;text-align:left}article th{background:var(--panel)}article pre{background:#0b0d11;padding:1rem;border-radius:8px;overflow-x:auto;border:1px solid var(--border)}article code{background:#0b0d11;padding:.1rem .3rem;border-radius:4px}article pre code{background:none;padding:0}.grounding{margin:2rem 0;padding:1rem 1.25rem;border-left:4px solid var(--grounding);background:#ffb45414;border-radius:6px}.grounding h3{margin-top:0;color:var(--grounding)}.backlinks{margin-top:2.5rem;border-top:1px solid var(--border);padding-top:1.5rem}.backlinks ul,.grounding ul{margin:.5rem 0 0;padding-left:1.2rem}.meta-type{display:flex;align-items:center;gap:.75rem}
+</style></head> <body> <header class="site"> <span class="brand">knowledge-bricks</span> <nav> <a href="/knowledge-bricks/">Home</a> <a href="/knowledge-bricks/graph/">Graph</a> </nav> </header> <main> <div class="meta-type"> <span class="chip">EOS Operator</span> </div> <h1>O6_ANCHORING</h1> <p class="desc">Anchoring operator that attaches evidence produced by the thing in question, not by the model, to a concept or claim before reasoning builds on it.</p> <ul class="tags"> <li>#eos</li><li>#operator</li><li>#anchoring</li><li>#evidence</li><li>#bundle-extension</li> </ul> <div class="grounding"> <h3>Grounding</h3> <p>Philosophical foundations ↔ EOS operators connected to this concept:</p> <ul> <li><a href="/knowledge-bricks/philosophy/tensions/testimony-observation/">Testimony ↔ Observation</a> <span style="color:var(--muted)">(Philosophical Tension)</span></li><li><a href="/knowledge-bricks/philosophy/nineteenth-twentieth/popper/">Karl Popper — Falsifiability and Bold Conjecture</a> <span style="color:var(--muted)">(Philosophical Model of Reality)</span></li><li><a href="/knowledge-bricks/philosophy/mind-and-machine/harnad/">Stevan Harnad — The Symbol Grounding Problem</a> <span style="color:var(--muted)">(Philosophical Model of Reality)</span></li><li><a href="/knowledge-bricks/philosophy/nineteenth-twentieth/peirce/">Charles Sanders Peirce — Pragmaticism</a> <span style="color:var(--muted)">(Philosophical Model of Reality)</span></li><li><a href="/knowledge-bricks/philosophy/tensions/embodied-symbolic/">Embodied ↔ Symbolic</a> <span style="color:var(--muted)">(Philosophical Tension)</span></li> </ul> </div> <article>  <h2 id="transformation">Transformation</h2>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>O6_ANCHORING : C → C + evidence_anchor</span></span></code></pre>
+<p>An anchoring operator. It attaches to a concept or a claim about the world evidence that was
+produced by the thing in question, not by the model. Valid anchors:</p>
+<ul>
+<li>execution output or a test result,</li>
+<li>a read of the actual file or system state,</li>
+<li>a measurement,</li>
+<li>a direct check by a person with access to the thing, recorded as their observation rather
+than as their summary.</li>
+</ul>
+<p>Two things are not anchors: re-reading one’s own reasoning, and another model agreeing. Both
+are produced by models.</p>
+<p>An anchor also reaches the agent as text: tool output arrives as tokens like everything else.
+What differs is its <strong>provenance</strong>. It was produced by the thing it is about, which makes it an
+index in Peirce’s sense. It is still a report, and it can be wrong: a flaky test, a stale read,
+a misconfigured probe. So it stays revisable. The
+<a href="/knowledge-bricks/philosophy/tensions/testimony-observation/">Testimony ↔ Observation tension</a> names the same
+twist: every observation layer must still report what it observed.</p>
+<blockquote>
+<p><strong>Bundle extension.</strong> O6 is not part of the ACA v5 specification this bundle encodes. It was
+added here (2026-12-15) as a new operator class in the sense of
+<a href="/knowledge-bricks/eos/operators/o-meta/">O_META</a>. A stable pattern became visible once the bundle described
+the <a href="/knowledge-bricks/eos/substrate/">substrate EOS runs on</a>: the agent is a language model, and its symbols
+were learned only from other symbols. Whether such symbols reach the world unaided is disputed.</p>
+</blockquote>
+<h2 id="engineering-mapping">Engineering mapping</h2>
+<p>Run it; don’t recite it. Execute the test instead of asserting it passes. Read the file instead
+of recalling it. Check the version that is actually installed. Query the running system instead
+of trusting a report about it. This is the idea of the World State / Kernel Truth layer, drafted
+in the July 2026 engineering spec (v4.2) kept with this bundle’s design documents. Accounts of
+what was done, by the user or by the agent, are testimony. What the execution environment
+shows, or what someone sees by checking it directly, is observation.</p>
+<p>Before claiming that a change works, state which observation would show that it does not. Then
+look. This follows <a href="/knowledge-bricks/philosophy/nineteenth-twentieth/popper/">Popper</a>: commit to a claim that
+could fail before checking it, rather than fitting the evidence after the fact.</p>
+<h2 id="philosophical-grounding">Philosophical grounding</h2>
+<p>Grounded in <a href="/knowledge-bricks/philosophy/mind-and-machine/harnad/">Harnad</a>: symbols learned only from other
+symbols need something that ties them to what they name. Also grounded in
+<a href="/knowledge-bricks/philosophy/nineteenth-twentieth/peirce/">Peirce</a>: a symbol signifies by convention, an index
+by a real connection to its object. Anchoring adds indices to a reasoning made of symbols. Only
+this distinction is drawn on, not Peirce’s wider account of the real as what inquiry converges
+on.</p>
+<p>O6 is a working discipline, not an answer. The agent anchors because without anchors it gets
+things wrong. Whether anchoring amounts to grounding in Harnad’s sense or only to better
+calibration is left open, as is the question the
+<a href="/knowledge-bricks/philosophy/tensions/embodied-symbolic/">Embodied ↔ Symbolic tension</a> asks: is some ground
+needed anyway? (O6 links to these two tensions, an exception to the one-way tension→operator
+rule recorded in AGENTS.md, because it was derived from them.)</p>
+<h2 id="composition-rules">Composition rules</h2>
+<p><strong>Invariant: no claim about the state of the world without an anchor.</strong> A claim that cannot be
+anchored is marked as unanchored, not asserted silently.</p>
+<p>In the default chain <code>O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3</code>, O6 first follows
+<a href="/knowledge-bricks/eos/operators/o1-foundation/">O1_FOUNDATION</a>. O1 constructs the frame (invariants,
+contracts, conventions), and O6 checks that frame against what the system actually does. The
+invariant is not tied to that slot. O6 recurs wherever a new world-claim appears later in the
+chain. For example, the dependency map from O4 is a claim about the code, and it is anchored by
+reading the code. The chain has depth 6, which does not trigger O_META’s optimization rule for
+chains deeper than 6.</p>
+<h2 id="relations">Relations</h2>
+<ul>
+<li>Follows and tests <a href="/knowledge-bricks/eos/operators/o1-foundation/">O1_FOUNDATION</a>.</li>
+<li>Feeds <a href="/knowledge-bricks/eos/operators/o5-de-referentialization/">O5_DE_REFERENTIALIZATION</a>: anchor what the
+system actually does before questioning why it does it. An unanchored “best practice” is a
+target for O5, not something O5 should spare.</li>
+<li>Its invariant is enforced by <a href="/knowledge-bricks/eos/operators/o-meta/">O_META</a>, alongside O1-before-O5.</li>
+<li>Answers several of the substrate limits listed in <a href="/knowledge-bricks/eos/substrate/">EOS Substrate</a>.</li>
+<li>Consistent with the axiom <a href="/knowledge-bricks/eos/axioms/no-fixed-grounding/">concepts have no fixed grounding</a>:
+an anchor is constructed, local and revisable, not a fixed ground.</li>
+<li>Consistent with the axiom
+<a href="/knowledge-bricks/eos/axioms/no-privileged-reference/">no privileged reference system exists</a>: an anchor is
+authoritative only locally, and only until a better observation replaces it.</li>
+</ul>  </article> <section class="backlinks"> <h3>Backlinks</h3> <ul> <li><a href="/knowledge-bricks/eos/axioms/no-fixed-grounding/">Concepts have no fixed grounding</a></li><li><a href="/knowledge-bricks/eos/axioms/no-privileged-reference/">No privileged reference system exists</a></li><li><a href="/knowledge-bricks/eos/operators/o-meta/">O_META</a></li><li><a href="/knowledge-bricks/eos/operators/o1-foundation/">O1_FOUNDATION</a></li><li><a href="/knowledge-bricks/eos/operators/o5-de-referentialization/">O5_DE_REFERENTIALIZATION</a></li><li><a href="/knowledge-bricks/eos/substrate/">EOS Substrate — What the Operators Run On</a></li><li><a href="/knowledge-bricks/eos/types/configuration/">Configuration</a></li><li><a href="/knowledge-bricks/eos/types/operator/">Operator</a></li><li><a href="/knowledge-bricks/philosophy/mind-and-machine/harnad/">Stevan Harnad — The Symbol Grounding Problem</a></li><li><a href="/knowledge-bricks/philosophy/nineteenth-twentieth/peirce/">Charles Sanders Peirce — Pragmaticism</a></li><li><a href="/knowledge-bricks/philosophy/tensions/embodied-symbolic/">Embodied ↔ Symbolic</a></li><li><a href="/knowledge-bricks/philosophy/tensions/testimony-observation/">Testimony ↔ Observation</a></li> </ul> </section> </main> </body></html>

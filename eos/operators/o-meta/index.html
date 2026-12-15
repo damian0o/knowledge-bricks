@@ -9,14 +9,17 @@
 <li><strong>Optimize operator graph</strong> — chain depth exceeds 6 operators.</li>
 <li><strong>Generate new operator class</strong> — a stable emergent pattern is detected.</li>
 <li><strong>Prune unstable transformations</strong> — O5 applied without O1 in the last 3 interactions.</li>
+<li><strong>Prune unanchored claims</strong> — claims about the state of the world asserted without an O6 anchor, and not marked unanchored, in the last 3 interactions.</li>
 </ul>
+<p>O6_ANCHORING is the first operator class added under the “new operator class” rule (2026-12-15). The bundle’s owner made the decision; the rule is how EOS frames its own extension.</p>
 <h2 id="philosophical-grounding">Philosophical grounding</h2>
 <p>O_META is the system reflecting on itself; it has no single philosopher. It enacts the self-extension and mutation rules (split, merge at sim > 0.85, introduce meta-operators when the graph exceeds 12 nodes) that keep the operator set coherent as it drifts.</p>
 <h2 id="composition-rules">Composition rules</h2>
-<p>Operates above the concept-level chain <code>O1 ∘ O4 ∘ O2 ∘ O5 ∘ O3</code>, never within it. It is the guardian of the O1-before-O5 invariant.</p>
+<p>Operates above the concept-level chain <code>O1 ∘ O6 ∘ O4 ∘ O2 ∘ O5 ∘ O3</code>, never within it. It is the guardian of two invariants: O1 before O5, and no world-claim without an O6 anchor (or an explicit unanchored mark).</p>
 <h2 id="relations">Relations</h2>
 <ul>
 <li>Prunes ungrounded uses of <a href="/knowledge-bricks/eos/operators/o5-de-referentialization/">O5_DE_REFERENTIALIZATION</a>.</li>
-<li>May merge or split any of <a href="/knowledge-bricks/eos/operators/o1-foundation/">O1_FOUNDATION</a>, <a href="/knowledge-bricks/eos/operators/o2-internalization/">O2_INTERNALIZATION</a>, <a href="/knowledge-bricks/eos/operators/o3-linguistic-shift/">O3_LINGUISTIC_SHIFT</a>, <a href="/knowledge-bricks/eos/operators/o4-relationalization/">O4_RELATIONALIZATION</a>.</li>
+<li>May merge or split any of <a href="/knowledge-bricks/eos/operators/o1-foundation/">O1_FOUNDATION</a>, <a href="/knowledge-bricks/eos/operators/o2-internalization/">O2_INTERNALIZATION</a>, <a href="/knowledge-bricks/eos/operators/o3-linguistic-shift/">O3_LINGUISTIC_SHIFT</a>, <a href="/knowledge-bricks/eos/operators/o4-relationalization/">O4_RELATIONALIZATION</a>, <a href="/knowledge-bricks/eos/operators/o6-anchoring/">O6_ANCHORING</a>.</li>
+<li>Prunes unanchored world-claims, enforcing <a href="/knowledge-bricks/eos/operators/o6-anchoring/">O6_ANCHORING</a>’s invariant.</li>
 <li>Maintains the open evolution described in <a href="/knowledge-bricks/eos/dynamics/">EOS System Dynamics</a>.</li>
-</ul>  </article> <section class="backlinks"> <h3>Backlinks</h3> <ul> <li><a href="/knowledge-bricks/eos/dynamics/">EOS System Dynamics</a></li><li><a href="/knowledge-bricks/eos/operators/o5-de-referentialization/">O5_DE_REFERENTIALIZATION</a></li><li><a href="/knowledge-bricks/eos/types/configuration/">Configuration</a></li><li><a href="/knowledge-bricks/eos/types/operator/">Operator</a></li> </ul> </section> </main> </body></html>
+</ul>  </article> <section class="backlinks"> <h3>Backlinks</h3> <ul> <li><a href="/knowledge-bricks/eos/dynamics/">EOS System Dynamics</a></li><li><a href="/knowledge-bricks/eos/operators/o5-de-referentialization/">O5_DE_REFERENTIALIZATION</a></li><li><a href="/knowledge-bricks/eos/operators/o6-anchoring/">O6_ANCHORING</a></li><li><a href="/knowledge-bricks/eos/types/configuration/">Configuration</a></li><li><a href="/knowledge-bricks/eos/types/operator/">Operator</a></li> </ul> </section> </main> </body></html>

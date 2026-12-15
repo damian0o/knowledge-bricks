@@ -71,6 +71,20 @@
       "url": "/eos/operators/o5-de-referentialization/"
     },
     {
+      "id": "eos/operators/o6-anchoring",
+      "label": "O6_ANCHORING",
+      "type": "EOS Operator",
+      "cluster": "eos",
+      "url": "/eos/operators/o6-anchoring/"
+    },
+    {
+      "id": "eos/substrate",
+      "label": "EOS Substrate — What the Operators Run On",
+      "type": "EOS Concept",
+      "cluster": "eos",
+      "url": "/eos/substrate/"
+    },
+    {
       "id": "eos/types/concept",
       "label": "Concept",
       "type": "EOS Type",
@@ -719,6 +733,16 @@
     },
     {
       "source": "eos/axioms/no-fixed-grounding",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/axioms/no-fixed-grounding",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/axioms/no-fixed-grounding",
       "target": "eos/operators/o5-de-referentialization",
       "kind": "structural"
     },
@@ -749,6 +773,11 @@
     },
     {
       "source": "eos/axioms/no-privileged-reference",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/axioms/no-privileged-reference",
       "target": "eos/axioms/no-fixed-grounding",
       "kind": "structural"
     },
@@ -766,6 +795,11 @@
       "source": "eos/dynamics",
       "target": "philosophy/poststructuralist/deleuze",
       "kind": "grounding"
+    },
+    {
+      "source": "eos/dynamics",
+      "target": "eos/substrate",
+      "kind": "structural"
     },
     {
       "source": "eos/dynamics",
@@ -804,7 +838,17 @@
     },
     {
       "source": "eos/operators/o-meta",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o-meta",
       "target": "eos/dynamics",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o1-foundation",
+      "target": "eos/operators/o6-anchoring",
       "kind": "structural"
     },
     {
@@ -914,7 +958,167 @@
     },
     {
       "source": "eos/operators/o5-de-referentialization",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o5-de-referentialization",
       "target": "eos/operators/o3-linguistic-shift",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "philosophy/tensions/testimony-observation",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "eos/operators/o-meta",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "eos/substrate",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "philosophy/nineteenth-twentieth/popper",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "philosophy/nineteenth-twentieth/peirce",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "eos/operators/o1-foundation",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "eos/operators/o5-de-referentialization",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "eos/axioms/no-fixed-grounding",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/operators/o6-anchoring",
+      "target": "eos/axioms/no-privileged-reference",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/mind-and-machine/large-language-models",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/empiricism-kant/kant",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/operators/o1-foundation",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/tensions/embodied-symbolic",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/mind-and-machine/harnad",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/tensions/testimony-observation",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/tensions/compression-fidelity",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/poststructuralist/foucault",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/operators/o5-de-referentialization",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/information/borges",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/operators/o2-internalization",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/nineteenth-twentieth/wittgenstein",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/operators/o3-linguistic-shift",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/nineteenth-twentieth/quine",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/poststructuralist/latour",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/operators/o4-relationalization",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "philosophy/nineteenth-twentieth/popper",
+      "kind": "grounding"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/axioms/no-fixed-grounding",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/substrate",
+      "target": "eos/dynamics",
       "kind": "structural"
     },
     {
@@ -945,6 +1149,11 @@
     {
       "source": "eos/types/configuration",
       "target": "eos/operators/o1-foundation",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/types/configuration",
+      "target": "eos/operators/o6-anchoring",
       "kind": "structural"
     },
     {
@@ -980,6 +1189,11 @@
     {
       "source": "eos/types/operator",
       "target": "eos/operators/o5-de-referentialization",
+      "kind": "structural"
+    },
+    {
+      "source": "eos/types/operator",
+      "target": "eos/operators/o6-anchoring",
       "kind": "structural"
     },
     {
@@ -2178,6 +2392,11 @@
       "kind": "influence"
     },
     {
+      "source": "philosophy/mind-and-machine/harnad",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "grounding"
+    },
+    {
       "source": "philosophy/mind-and-machine/jepa-world-models",
       "target": "philosophy/mind-and-machine/large-language-models",
       "kind": "influence"
@@ -2501,6 +2720,11 @@
       "source": "philosophy/nineteenth-twentieth/peirce",
       "target": "philosophy/tensions/embodied-symbolic",
       "kind": "influence"
+    },
+    {
+      "source": "philosophy/nineteenth-twentieth/peirce",
+      "target": "eos/operators/o6-anchoring",
+      "kind": "grounding"
     },
     {
       "source": "philosophy/nineteenth-twentieth/popper",
@@ -3199,7 +3423,7 @@
     },
     {
       "source": "philosophy/tensions/embodied-symbolic",
-      "target": "eos/operators/o1-foundation",
+      "target": "eos/operators/o6-anchoring",
       "kind": "grounding"
     },
     {
@@ -3384,7 +3608,7 @@
     },
     {
       "source": "philosophy/tensions/testimony-observation",
-      "target": "eos/operators/o1-foundation",
+      "target": "eos/operators/o6-anchoring",
       "kind": "grounding"
     },
     {
