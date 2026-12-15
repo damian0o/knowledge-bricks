@@ -1,14 +1,15 @@
 # knowledge-bricks — Roadmap / Future Plans
 
-_Last updated: 2026-06-22_
+_Last updated: 2026-12-15_
 
 A running list of where this project could go next. Not a commitment — a menu of
 the highest-value moves, grouped by theme. Tick items as they ship; add new ideas freely.
 
 ## Current state (done)
-- OKF v0.1 bundle: **75 concepts** — EOS (operators, axioms, types, dynamics) + a philosophy
-  graph of conceptions of reality (ancient → quantum) + a cross-cultural / non-Western cluster.
-- 7 operator-grounding thinkers + cross-cultural antecedents (Nāgārjuna → no-fixed-grounding,
+- OKF v0.1 bundle: **102 concepts**. EOS (7 operators incl. the O6_ANCHORING bundle extension,
+  3 axioms, types, dynamics, substrate) + a philosophy graph of conceptions of reality across 10
+  clusters (ancient → quantum, cross-cultural, mind-and-machine, information) and a tensions layer.
+- 9 operator-grounding thinkers + cross-cultural antecedents (Nāgārjuna → no-fixed-grounding,
   dependent origination → O4) wired as a bidirectional grounding spine.
 - `tools/okf-to-astro/` builder → static site with a typed interactive knowledge graph.
 - Live on GitHub Pages: **https://damian0o.github.io/knowledge-bricks/** ; CI auto-deploys

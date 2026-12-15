@@ -39,7 +39,7 @@ question at the level of experiment.
 - [O2_INTERNALIZATION](/eos/operators/o2-internalization.md) maps-onto the Mind-dependent pole in
   engineering form: it relocates a concept into a particular user's cognitive frame.
 - [O1_FOUNDATION](/eos/operators/o1-foundation.md) supplies the working Mind-independent pole:
-  shared anchors treated as there-for-everyone, for now.
+  shared reference points treated as there-for-everyone, for now.
 
 ## Relations
 

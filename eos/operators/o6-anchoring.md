@@ -39,7 +39,7 @@ look.
 Grounded in [Harnad](/philosophy/mind-and-machine/harnad.md): symbols that lead only to other
 symbols never reach the ground, so something must tie them to what they name. Also grounded in
 [Peirce](/philosophy/nineteenth-twentieth/peirce.md): a symbol signifies by convention, an index
-by a real connection to its object. Anchoring adds indices to a reasoning made of symbols. The
+by a real connection to its object. Anchoring adds indices to a reasoning made of symbols. Only this distinction is drawn on, not Peirce's wider account of the real as what inquiry converges on. The
 composition rule draws on [Popper](/philosophy/nineteenth-twentieth/popper.md): commit to a
 claim that could fail before checking it, rather than fitting the evidence after the fact.
 
